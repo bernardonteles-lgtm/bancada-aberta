@@ -64,7 +64,7 @@ html{scroll-padding-top:64px;scroll-behavior:smooth}
   </div>
 </div></header>
 <nav class="nav"><div class="wrap">
-  <a href="#experiencia">Experiência</a><a href="#lei">Lei da reflexão</a><a href="#exercicios">Exercícios</a><a href="#dia-a-dia">Espelhos no dia a dia</a><a href="#ficha-extra">Ficha extra</a>
+  <a href="#experiencia">Experiência</a><a href="#lei">Lei da reflexão</a><a href="#exercicios">Exercícios</a><a href="#dia-a-dia">Espelhos no dia a dia</a><a href="#ficha-extra">Ficha extra</a><a href="#imagens">Imagens no espelho</a>
 </div></nav>
 
 <style>
@@ -489,6 +489,72 @@ select{font:inherit;font-size:16px;min-height:44px;border-radius:8px;border:1.5p
   </div>
   <p class="kick" style="margin-top:22px">Os ângulos das figuras foram medidos nas fotografias da tua folha (±2°). Na folha, mede sempre com o esquadro. Die Winkel wurden auf den Fotos gemessen (±2°); miss auf dem Blatt immer mit dem Geodreieck nach.</p>
 </section>
+<!-- ================= IMAGENS NO ESPELHO ================= -->
+<style>
+.room-read{font-size:15px;color:var(--mut)}
+.blue{fill:none;stroke:var(--pen);stroke-width:7;stroke-linecap:round;opacity:.85}
+.dash{stroke-dasharray:6 5}
+.grid{stroke:var(--line);stroke-width:1}
+</style>
+<section class="sheet" id="imagens">
+  <p class="kick">Ótica (luz) · Optik (Licht)</p>
+  <h2>Imagens num espelho plano</h2>
+  <div class="two">
+    <div>
+      <p>As imagens num espelho são <b>virtuais</b> (aparentes). A imagem é <b>do mesmo tamanho</b> que o objeto e está <b>à mesma distância</b> do espelho, só que atrás dele. Para quem olha, a esquerda e a direita, o cima e o baixo não ficam trocados no espelho. O nosso cérebro coloca a imagem no sítio onde se encontram os raios de luz <b>prolongados para trás</b> do espelho.</p>
+      <p style="font-size:15.5px"><b>Afinal, a imagem é «trocada» ou não?</b> O espelho troca a <i>frente</i> com o <i>trás</i>. Se levantares a mão direita, a imagem levanta a mão que está do mesmo lado. Dizemos que a imagem é «trocada da esquerda para a direita» porque, se ela fosse uma pessoa virada para ti, a mão levantada seria a esquerda dela.</p>
+    </div>
+    <div class="fig"><svg id="sb0" viewBox="0 0 470 300" role="img" aria-label="Pessoa de 1,80 m a 0,90 m do espelho e a sua imagem à mesma distância atrás do espelho"></svg></div>
+  </div>
+  <div class="de"><b>Spiegelbilder</b> sind virtuelle (scheinbare) Bilder. Das Spiegelbild ist genauso groß wie der Gegenstand und genauso weit vom Spiegel entfernt. Für einen Betrachter sind links und rechts, oben und unten im Spiegel nicht vertauscht. Unser Gehirn verlegt das Spiegelbild dorthin, wo sich die nach hinten verlängerten Lichtstrahlen treffen. (Vertauscht sind eigentlich vorne und hinten.)</div>
+
+  <div class="task">
+    <h3>Como desenhar imagens no espelho</h3>
+    <ol class="steps">
+      <li>Escolhe um ponto (H) do objeto real e, com a lei da reflexão, desenha os raios de luz até ao olho.</li>
+      <li>Prolonga o raio que vai do espelho para o olho para trás do espelho (linha tracejada; a seta aponta para o olho).</li>
+      <li>Escolhe mais pontos e desenha a imagem no espelho.</li>
+    </ol>
+    <p><b>Atalho:</b> cada ponto da imagem fica na perpendicular ao espelho, à mesma distância do outro lado. Depois liga esse ponto da imagem ao olho: onde a linha corta o espelho, é aí que o raio é refletido.</p>
+    <div class="de"><b>Anleitung: Spiegelbilder zeichnen.</b> 1. Einen Punkt (H) des realen Bildes auswählen und mithilfe des Reflexionsgesetzes die Lichtstrahlen zum Auge zeichnen. 2. Ausgehenden Lichtstrahl vom Spiegel zum Auge hinter den Spiegel verlängern (gestrichelte Linie, Pfeil zeigt zum Auge). 3. Weitere Punkte auswählen und Spiegelbild zeichnen. <b>Abkürzung:</b> Jeder Bildpunkt liegt senkrecht hinter dem Spiegel, genauso weit entfernt. Verbinde ihn mit dem Auge: Wo die Linie den Spiegel schneidet, wird der Strahl reflektiert.</div>
+  </div>
+
+  <div class="task">
+    <h3>Tarefa 1</h3>
+    <div class="g3" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))">
+      <div class="card rv" id="sb1a"><span class="tag">a) Desenha a imagem da vela no espelho.</span>
+        <div class="fig"><svg id="sb1aF" viewBox="0 0 480 320" role="img" aria-label="Vela, olho e espelho numa quadrícula"></svg></div>
+        <div class="row"><button class="btn" data-rev="sb1a" data-lab="Ver solução">Ver solução</button></div>
+        <div class="sol pen">A chama A está a 3 quadrados do espelho, por isso a imagem A' fica 3 quadrados atrás dele, à mesma altura. A vela da imagem tem o mesmo tamanho. O raio sai de A, bate no espelho e vai para o olho; o prolongamento tracejado para trás do espelho chega a A'.</div>
+      </div>
+      <div class="card rv" id="sb1b"><span class="tag">b) Descobre que tamanho tem de ter o espelho para a pessoa se ver da cabeça aos pés.</span>
+        <div class="fig"><svg id="sb1bF" viewBox="0 0 480 300" role="img" aria-label="Pessoa de 1,8 m, espelho e imagem"></svg></div>
+        <div class="row"><button class="btn" data-rev="sb1b" data-lab="Ver solução">Ver solução</button></div>
+        <div class="sol pen">O espelho tem de ter pelo menos <b>metade da altura</b> da pessoa: 1,8 m : 2 = <b>0,90 m</b>. A borda de cima fica a meio entre os olhos e o topo da cabeça; a de baixo, a meio da altura dos olhos. Isto não depende da distância ao espelho!</div>
+      </div>
+    </div>
+    <div class="de"><b>Aufgabe 1:</b> a) Das Spiegelbild der Kerze liegt genauso weit hinter dem Spiegel (3 Kästchen) und ist genauso groß. Der Lichtstrahl geht von A zum Spiegel und dann zum Auge; die gestrichelte Verlängerung hinter dem Spiegel trifft A'. b) Der Spiegel muss mindestens halb so groß sein wie die Person: 1,8 m : 2 = 0,90 m. Die Oberkante liegt in der Mitte zwischen Augen und Scheitel, die Unterkante auf halber Augenhöhe. Das hängt nicht vom Abstand zum Spiegel ab!</div>
+  </div>
+
+  <div class="task">
+    <h3>Tarefa 2 · O pai e a filha estão em frente ao espelho</h3>
+    <p>a) Desenha o percurso dos raios quando o pai vê no espelho a lâmpada (como um ponto). b) … quando o pai se vê a si próprio da cabeça aos pés. c) … quando o pai vê a filha da cabeça aos pés. d) Descobre a que altura tem de estar o espelho em cada caso e que tamanho tem de ter, no mínimo.</p>
+    <div class="row seg" id="roomMode"><button class="btn" data-m="a" aria-pressed="true">a) Lâmpada</button><button class="btn" data-m="b" aria-pressed="false">b) O pai a si próprio</button><button class="btn" data-m="c" aria-pressed="false">c) O pai vê a filha</button></div>
+    <div class="fig"><svg id="room" viewBox="0 0 720 350" role="img" aria-label="Pai, filha, lâmpada, espelho e as respetivas imagens"></svg></div>
+    <label class="kick" for="fd">Distância do pai ao espelho</label>
+    <input type="range" id="fd" min="160" max="340" value="240">
+    <p id="roomOut" class="pen" aria-live="polite"></p>
+    <p id="roomDe" class="room-read"></p>
+    <p class="kick">Valores de exemplo: pai com 1,80 m (olhos a 1,68 m), filha com 1,20 m a 1,20 m do espelho, lâmpada a 2,80 m de altura. Na tua folha, mede no desenho: o método é o mesmo.</p>
+    <div style="overflow-x:auto"><table>
+      <tr><th>d) Resumo</th><th>Onde tem de estar o espelho</th><th>Tamanho mínimo</th></tr>
+      <tr><td style="text-align:left">a) lâmpada</td><td class="hand" id="dA"></td><td class="hand">um espelho pequeno chega</td></tr>
+      <tr><td style="text-align:left">b) o pai a si próprio</td><td class="hand" id="dB"></td><td class="hand">0,90 m (metade da altura do pai)</td></tr>
+      <tr><td style="text-align:left">c) o pai vê a filha</td><td class="hand" id="dC"></td><td class="hand" id="dC2"></td></tr>
+    </table></div>
+    <div class="de"><b>Aufgabe 2: Vater und Tochter stehen vor dem Spiegel.</b> So geht's: Zuerst das Spiegelbild zeichnen (gleich groß, gleich weit hinter dem Spiegel). Dann den Bildpunkt mit dem Auge des Vaters verbinden: Wo die Linie den Spiegel schneidet, wird der Strahl reflektiert. Hinter dem Spiegel gestrichelt, vor dem Spiegel durchgezogen, Pfeil zum Auge. a) Für die Lampe reicht ein kleiner Spiegel an dieser einen Stelle. b) Für sich selbst braucht der Vater einen Spiegel, der halb so groß ist wie er: 0,90 m. c) Für die Tochter hängt die Größe vom Abstand ab (siehe Tabelle).</div>
+  </div>
+</section>
 </main>
 
 <script>
@@ -854,6 +920,84 @@ const boxes = [
     'Raio da esquerda: um espelho a 45° («\\») manda-o para a saída da direita. Raio da direita (setas nos dois sentidos): bate perpendicularmente num espelho horizontal (α = 0°) e volta pelo mesmo caminho.']
 ];
 q('#u5').innerHTML = boxes.map(([t, pr, so, sol]) => card('u5' + t, t, pr + `<g class="s">${so}</g>`, '0 0 270 240', sol, 'Tarefa 5' + t)).join('');
+/* ---------- imagens no espelho ---------- */
+const mFmt = v => v.toFixed(2).replace('.', ',');
+function stick(x, foot, h, faint) {
+  const top = foot - h, hr = h * 0.075, neck = top + 2 * hr, hip = foot - h * 0.47, sh = neck + h * 0.06, w = 'stroke="var(--ink)" stroke-width="2.4" fill="none"';
+  return `<g${faint ? ' opacity=".35" stroke-dasharray="4 3"' : ''}><circle cx="${r1(x)}" cy="${r1(top + hr)}" r="${r1(hr)}" ${w}/>` +
+    `<line x1="${r1(x)}" y1="${r1(neck)}" x2="${r1(x)}" y2="${r1(hip)}" ${w}/><line x1="${r1(x)}" y1="${r1(hip)}" x2="${r1(x - h * .09)}" y2="${foot}" ${w}/><line x1="${r1(x)}" y1="${r1(hip)}" x2="${r1(x + h * .09)}" y2="${foot}" ${w}/>` +
+    `<line x1="${r1(x - h * .12)}" y1="${r1(sh + h * .14)}" x2="${r1(x)}" y2="${r1(sh)}" ${w}/><line x1="${r1(x)}" y1="${r1(sh)}" x2="${r1(x + h * .12)}" y2="${r1(sh + h * .14)}" ${w}/></g>`;
+}
+// where the ray from point Q to the eye E is reflected on a vertical mirror at x = mx
+const mirPt = (E, Q, mx) => { const Qi = [2 * mx - Q[0], Q[1]], t = (mx - E[0]) / (Qi[0] - E[0]); return [[mx, E[1] + t * (Qi[1] - E[1])], Qi]; };
+function viaMirror(E, Q, mx) { const [M, Qi] = mirPt(E, Q, mx); return { M, Qi, s: ray(Q, M, 'inc') + ray(M, E, 'ref') + `<line x1="${r1(M[0])}" y1="${r1(M[1])}" x2="${r1(Qi[0])}" y2="${r1(Qi[1])}" class="ref dash" opacity=".75"/>` }; }
+const eyeDot = E => `<circle cx="${r1(E[0])}" cy="${r1(E[1])}" r="4.5" fill="var(--pen)"/>`;
+
+/* example figure: 1.80 m person at 0.90 m */
+{
+  const F = 270, mx = 250, x = 160, E = [x, F - 168];
+  let s = ln([20, F], [450, F], 'thin') + mirror([mx, 30], [mx, F], 0) + stick(x, F, 180) + stick(2 * mx - x, F, 180, true);
+  const a = viaMirror(E, [x, F - 180], mx), b = viaMirror(E, [x, F], mx);
+  s += a.s + b.s + `<line x1="${mx}" y1="${r1(a.M[1])}" x2="${mx}" y2="${r1(b.M[1])}" class="blue"/>` + eyeDot(E);
+  s += tx([(x + mx) / 2, F + 16], '0,90 m', 'lab lM') + tx([(mx + 2 * mx - x) / 2, F + 16], '0,90 m', 'lab lM');
+  s += tx([x - 40, F - 90], '1,80 m', 'lab lM') + tx([2 * mx - x + 44, F - 90], '1,80 m', 'lab lM') + tx([2 * mx - x, 22], 'imagem', 'lab lM') + tx([mx + 28, (a.M[1] + b.M[1]) / 2], '0,90 m', 'lP');
+  q('#sb0').innerHTML = s;
+}
+/* task 1a: candle */
+{
+  let s = ''; for (let x = 0; x <= 480; x += 30) s += ln([x, 0], [x, 320], 'grid'); for (let y = 0; y <= 320; y += 30) s += ln([0, y], [480, y], 'grid');
+  const mx = 270, F = 300, A = [180, 180], E = [75, 105];
+  s += ln([20, F], [460, F], 'thin') + mirror([mx, 40], [mx, F], 0) + tx([mx + 30, 30], 'espelho', 'lab lM');
+  const candle = (cx, faint) => `<g${faint ? ' opacity=".55" stroke-dasharray="4 3"' : ''}><rect x="${cx - 15}" y="210" width="30" height="${F - 210}" fill="none" stroke="var(--ink)" stroke-width="2.2"/><path d="M${cx} ${A[1]} C${cx - 13} 198 ${cx - 8} 210 ${cx} 210 C${cx + 8} 210 ${cx + 13} 198 ${cx} ${A[1]}Z" fill="var(--beam)" stroke="var(--ink)" stroke-width="1.6"/></g>`;
+  s += candle(180) + tx([A[0] - 12, A[1] - 8], 'A', 'lab');
+  s += `<ellipse cx="${E[0]}" cy="${E[1]}" rx="17" ry="9" fill="none" stroke="var(--ink)" stroke-width="2"/><circle cx="${E[0] + 6}" cy="${E[1]}" r="4" fill="var(--ink)"/>` + tx([E[0], E[1] - 22], 'olho', 'lab lM');
+  const v = viaMirror(E, A, mx);
+  s += `<g class="s">${candle(2 * mx - 180, true)}${tx([2 * mx - 180 + 14, A[1] - 8], "A'", 'lab lP')}${v.s}<line x1="${A[0]}" y1="${A[1]}" x2="${2 * mx - A[0]}" y2="${A[1]}" class="thin dash"/>${tx([225, A[1] + 14], '3', 'lab lM')}${tx([315, A[1] + 14], '3', 'lab lM')}</g>`;
+  q('#sb1aF').innerHTML = s;
+}
+/* task 1b: how big must the mirror be */
+{
+  let s = ''; for (let x = 0; x <= 480; x += 30) s += ln([x, 0], [x, 300], 'grid'); for (let y = 10; y <= 300; y += 30) s += ln([0, y], [480, y], 'grid');
+  const mx = 270, F = 280, x = 180, E = [x, F - 168];
+  s += mirror([mx, 30], [mx, 290], 0) + stick(x, F, 180) + stick(2 * mx - x, F, 180, true);
+  s += tx([x - 16, F - 186], 'A', 'lab') + tx([x - 16, F + 10], 'B', 'lab') + tx([2 * mx - x + 18, F - 186], "A'", 'lab') + tx([2 * mx - x + 18, F + 10], "B'", 'lab');
+  s += ln([x - 50, F - 180], [x - 50, F], 'thin') + tx([x - 72, F - 90], '1,8 m', 'lab lM');
+  const a = viaMirror(E, [x, F - 180], mx), b = viaMirror(E, [x, F], mx);
+  s += `<g class="s">${a.s}${b.s}<line x1="${mx}" y1="${r1(a.M[1])}" x2="${mx}" y2="${r1(b.M[1])}" class="blue"/>${eyeDot(E)}${tx([mx + 34, (a.M[1] + b.M[1]) / 2], '0,90 m', 'lP')}</g>`;
+  q('#sb1bF').innerHTML = s;
+}
+/* task 2: father, daughter, lamp */
+let roomMode = 'a';
+const fd = q('#fd');
+function drawRoom() {
+  const F = 330, mx = 420, px = 100, fx = mx - +fd.value, dx = mx - 120, L = [150, F - 280], E = [fx, F - 168];
+  let s = ln([0, F], [720, F], 'thin') + `<rect x="${mx}" y="20" width="300" height="${F - 20}" fill="var(--de)" opacity=".6"/>` + mirror([mx, 20], [mx, F], 0);
+  s += tx([mx + 150, 36], 'atrás do espelho (imagens)', 'lab lM');
+  const lamp = (p, faint) => `<g${faint ? ' opacity=".4"' : ''}><line x1="${p[0]}" y1="0" x2="${p[0]}" y2="${p[1] - 10}" stroke="var(--ink)" stroke-width="2"/><path d="M${p[0] - 16} ${p[1] + 4} L${p[0] - 8} ${p[1] - 10} L${p[0] + 8} ${p[1] - 10} L${p[0] + 16} ${p[1] + 4}Z" fill="var(--ink)"/><circle cx="${p[0]}" cy="${p[1] + 6}" r="5" fill="var(--beam)"/></g>`;
+  s += lamp(L) + lamp([2 * mx - L[0], L[1]], true);
+  s += stick(fx, F, 180) + stick(dx, F, 120) + stick(2 * mx - fx, F, 180, true) + stick(2 * mx - dx, F, 120, true);
+  s += tx([fx, F + 14], 'pai', 'lab lM') + tx([dx, F + 14], 'filha', 'lab lM');
+  const h = y => (F - y) / px;
+  let out = '', de = '', top, bot;
+  const pts = roomMode === 'a' ? [[L[0], L[1] + 6]] : roomMode === 'b' ? [[fx, F - 180], [fx, F]] : [[dx, F - 120], [dx, F]];
+  const res = pts.map(Q => viaMirror(E, Q, mx));
+  res.forEach(r => s += r.s);
+  top = Math.min(...res.map(r => r.M[1])); bot = Math.max(...res.map(r => r.M[1]));
+  s += `<line x1="${mx}" y1="${r1(top - (res.length < 2 ? 4 : 0))}" x2="${mx}" y2="${r1(bot + (res.length < 2 ? 4 : 0))}" class="blue"/>` + eyeDot(E);
+  if (roomMode === 'a') { out = `O pai vê a lâmpada no ponto do espelho a ${mFmt(h(top))} m de altura. Basta um espelho pequeno a essa altura.`; de = `Der Vater sieht die Lampe an der Stelle des Spiegels in ${mFmt(h(top))} m Höhe. Ein kleiner Spiegel dort reicht.`; }
+  else { const size = h(top) - h(bot); out = `O espelho tem de ir de ${mFmt(h(bot))} m até ${mFmt(h(top))} m de altura: no mínimo ${mFmt(size)} m.` + (roomMode === 'b' ? ' É metade da altura do pai. Muda a distância: o tamanho não muda!' : ' Aqui o tamanho depende das distâncias.'); de = `Der Spiegel muss von ${mFmt(h(bot))} m bis ${mFmt(h(top))} m Höhe reichen: mindestens ${mFmt(size)} m.`; }
+  q('#room').innerHTML = s; q('#roomOut').textContent = out; q('#roomDe').textContent = de;
+  const save = roomMode; const sum = {};
+  ['a', 'b', 'c'].forEach(m => { const P2 = m === 'a' ? [[L[0], L[1] + 6]] : m === 'b' ? [[fx, F - 180], [fx, F]] : [[dx, F - 120], [dx, F]]; const ys = P2.map(Q => h(mirPt(E, Q, mx)[0][1])); sum[m] = [Math.min(...ys), Math.max(...ys)]; });
+  q('#dA').textContent = `um ponto a ${mFmt(sum.a[1])} m de altura`;
+  q('#dB').textContent = `de ${mFmt(sum.b[0])} m a ${mFmt(sum.b[1])} m de altura`;
+  q('#dC').textContent = `de ${mFmt(sum.c[0])} m a ${mFmt(sum.c[1])} m de altura`;
+  q('#dC2').textContent = `${mFmt(sum.c[1] - sum.c[0])} m (com o pai a ${mFmt(+fd.value / 100)} m do espelho)`;
+  roomMode = save;
+}
+qa('#roomMode button').forEach(b => b.addEventListener('click', () => { roomMode = b.dataset.m; qa('#roomMode button').forEach(x => x.setAttribute('aria-pressed', x === b)); drawRoom(); }));
+fd.addEventListener('input', drawRoom); drawRoom();
+
 }
 </script>
 </body>
