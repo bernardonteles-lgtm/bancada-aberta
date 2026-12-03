@@ -12,8 +12,10 @@
    PICTURE: the protractor disc (Winkelscheibe) with lamp, mirror and both rays, live; every exercise drawn and solvable
    COLOUR and TYPE: white paper and ink; green incident ray, blue reflected ray, red normal (the student's own colours); Atkinson Hyperlegible + Kalam
    LAYOUT: one column of sheets, figures beside the questions, the German under each part */
-:root{color-scheme:light dark;--bg:light-dark(#e9ede6,#0f1317);--paper:light-dark(#fff,#191e24);--ink:light-dark(#18202b,#e7ecf1);--mut:light-dark(#5a6472,#9aa6b3);--line:light-dark(#d8dee5,#2f3842);--pen:light-dark(#1d4ed8,#8fb3ff);--red:light-dark(#c62828,#ff8a80);--inc:light-dark(#2b8a3e,#69db7c);--ref:light-dark(#1971c2,#74c0fc);--lot:light-dark(#e03131,#ff8787);--mir:light-dark(#495057,#b8c0c8);--hl:light-dark(#d8f5a2,#2e4a1c);--de:light-dark(#f3f5f7,#20262e);--disc:light-dark(#fbfbf7,#20262d);--beam:light-dark(#f2c94c,#d9b23a);--ok:light-dark(#2b8a3e,#69db7c);--sans:"Atkinson Hyperlegible",system-ui,sans-serif;--hand:"Kalam","Comic Sans MS",cursive}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#e9ede6;--paper:#fff;--ink:#18202b;--mut:#5a6472;--line:#d8dee5;--pen:#1d4ed8;--red:#c62828;--inc:#2b8a3e;--ref:#1971c2;--lot:#e03131;--mir:#495057;--hl:#d8f5a2;--de:#f3f5f7;--disc:#fbfbf7;--beam:#f2c94c;--ok:#2b8a3e;--sans:"Atkinson Hyperlegible",system-ui,sans-serif;--hand:"Kalam","Comic Sans MS",cursive}
+/* plain colour values first, so older iPads and Safari versions still get every colour */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1317;--paper:#191e24;--ink:#e7ecf1;--mut:#9aa6b3;--line:#2f3842;--pen:#8fb3ff;--red:#ff8a80;--inc:#69db7c;--ref:#74c0fc;--lot:#ff8787;--mir:#b8c0c8;--hl:#2e4a1c;--de:#20262e;--disc:#20262d;--beam:#d9b23a;--ok:#69db7c}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1317;--paper:#191e24;--ink:#e7ecf1;--mut:#9aa6b3;--line:#2f3842;--pen:#8fb3ff;--red:#ff8a80;--inc:#69db7c;--ref:#74c0fc;--lot:#ff8787;--mir:#b8c0c8;--hl:#2e4a1c;--de:#20262e;--disc:#20262d;--beam:#d9b23a;--ok:#69db7c}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--sans);overflow-x:clip}
 h1,h2,h3{line-height:1.12;text-wrap:balance;margin:0 0 .4em}h2{font-size:clamp(26px,3.4vw,36px)}h3{font-size:20px;margin-top:1.4em}
@@ -99,7 +101,7 @@ svg text{font-family:var(--sans)}
 <style>
 .opts{display:grid;gap:8px;margin:8px 0}
 .opt{text-align:left;min-height:44px;padding:10px 14px;border:1.5px solid var(--line);border-radius:8px;background:transparent;color:var(--ink);cursor:pointer}
-.opt.good{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,transparent)}.opt.wrong{border-color:var(--red);background:color-mix(in srgb,var(--red) 10%,transparent)}
+.opt.good{border-color:var(--ok);background:rgba(43,138,62,.12);background:color-mix(in srgb,var(--ok) 12%,transparent)}.opt.wrong{border-color:var(--red);background:rgba(198,40,40,.1);background:color-mix(in srgb,var(--red) 10%,transparent)}
 .disc{fill:var(--disc);stroke:var(--mut);stroke-width:1.2}.tick{stroke:var(--mut);stroke-width:1}.tl{fill:var(--mut);font-size:11px}
 .lamp{fill:var(--ink)}
 .read{display:flex;gap:18px;flex-wrap:wrap;font-size:20px;font-weight:700;margin:6px 0}
@@ -361,7 +363,7 @@ select{font:inherit;font-size:16px;min-height:44px;border-radius:8px;border:1.5p
 .game .btn{min-height:40px;padding:6px 10px;font-size:15px}
 .game .ex{grid-column:1/-1;font-size:15px}
 .stack td{text-align:left}
-@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;white-space:normal;font-weight:700;font-family:var(--sans);font-size:13px;color:var(--mut)}.game .it,.vf .it{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:left;float:inline-start;width:8em;margin-inline-start:-8.5em;white-space:normal;font-weight:700;font-family:var(--sans);font-size:13px;color:var(--mut)}.game .it,.vf .it{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="sheet" id="dia-a-dia">
   <p class="kick">Trabalho de investigação para casa · Forscherauftrag für zu Hause</p>
