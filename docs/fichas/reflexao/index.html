@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reflexão da luz · ficha resolvida</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a teacher's worksheet, solved: calm, clear, encouraging
+   IDEA: the printed optics sheet, with the answers written in blue pen and the corrections in red pen
+   PICTURE: the protractor disc (Winkelscheibe) with lamp, mirror and both rays, live; every exercise drawn and solvable
+   COLOUR and TYPE: white paper and ink; green incident ray, blue reflected ray, red normal (the student's own colours); Atkinson Hyperlegible + Kalam
+   LAYOUT: one column of sheets, figures beside the questions, the German under each part */
+:root{color-scheme:light dark;--bg:light-dark(#e9ede6,#0f1317);--paper:light-dark(#fff,#191e24);--ink:light-dark(#18202b,#e7ecf1);--mut:light-dark(#5a6472,#9aa6b3);--line:light-dark(#d8dee5,#2f3842);--pen:light-dark(#1d4ed8,#8fb3ff);--red:light-dark(#c62828,#ff8a80);--inc:light-dark(#2b8a3e,#69db7c);--ref:light-dark(#1971c2,#74c0fc);--lot:light-dark(#e03131,#ff8787);--mir:light-dark(#495057,#b8c0c8);--hl:light-dark(#d8f5a2,#2e4a1c);--de:light-dark(#f3f5f7,#20262e);--disc:light-dark(#fbfbf7,#20262d);--beam:light-dark(#f2c94c,#d9b23a);--ok:light-dark(#2b8a3e,#69db7c);--sans:"Atkinson Hyperlegible",system-ui,sans-serif;--hand:"Kalam","Comic Sans MS",cursive}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--sans);overflow-x:clip}
+h1,h2,h3{line-height:1.12;text-wrap:balance;margin:0 0 .4em}h2{font-size:clamp(26px,3.4vw,36px)}h3{font-size:20px;margin-top:1.4em}
+p{margin:.45em 0}button{font:inherit}
+.pen{font-family:var(--hand);color:var(--pen);font-size:19px;line-height:1.35}
+.red{font-family:var(--hand);color:var(--red);font-size:18px}
+.de{background:var(--de);border-left:4px solid var(--mut);padding:10px 14px;margin:12px 0 4px;font-size:15.5px;border-radius:0 6px 6px 0}
+.de::before{content:"Auf Deutsch";display:block;font-weight:700;font-size:13px;color:var(--mut);margin-bottom:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--paper);border-bottom:1px solid var(--line);padding:clamp(22px,4vw,48px) max(5vw,16px) 18px}
+.top .wrap,.wrap{max-width:1080px;margin:0 auto}
+.top h1{font-size:clamp(32px,5vw,52px);letter-spacing:-.01em}
+.top .sub{color:var(--mut);max-width:62ch}
+.nav{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;gap:6px;overflow-x:auto;padding:8px max(5vw,16px)}
+.nav a{flex:none;color:var(--ink);text-decoration:none;padding:8px 12px;border-radius:999px;font-size:15px;border:1px solid var(--line)}
+.nav a:hover{border-color:var(--ink)}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+.voc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:2px 24px;margin-top:14px;font-size:15px}
+.voc div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dotted var(--line);padding:3px 0}
+.voc b{font-weight:700}.voc span{color:var(--mut);text-align:right}
+</style>
+<header class="top"><div class="wrap">
+  <h1>Como é que um espelho reflete a luz?</h1>
+  <p class="sub">Ficha resolvida e interativa de ótica (7.º ano): as mesmas tarefas da tua folha, pela mesma ordem. As respostas estão escritas <span class="pen">a azul</span>, as correções ao que escreveste <span class="red">a vermelho</span>. Por baixo de cada parte está a versão em alemão.</p>
+  <div class="de">Wie reflektiert ein Spiegel das Licht? Gelöstes, interaktives Arbeitsblatt zur Optik (Klasse 7): dieselben Aufgaben in derselben Reihenfolge. Lösungen in Blau, Korrekturen in Rot.</div>
+  <h3>Vocabulário · Wortspeicher</h3>
+  <div class="voc">
+    <div><b>o espelho</b><span>der Spiegel</span></div>
+    <div><b>o raio de luz</b><span>der Lichtstrahl</span></div>
+    <div><b>incidir (a luz chega)</b><span>einfallen</span></div>
+    <div><b>refletir (devolver a luz)</b><span>reflektieren, zurückwerfen</span></div>
+    <div><b>a normal (a 90° do espelho)</b><span>das Lot</span></div>
+    <div><b>o ângulo de incidência α</b><span>der Einfallswinkel α</span></div>
+    <div><b>o ângulo de reflexão β</b><span>der Reflexionswinkel β</span></div>
+    <div><b>perpendicular (a 90°)</b><span>senkrecht</span></div>
+    <div><b>o plano</b><span>die Ebene</span></div>
+    <div><b>o disco graduado</b><span>die Winkelscheibe</span></div>
+    <div><b>ler um valor</b><span>ablesen</span></div>
+    <div><b>o esquadro</b><span>das Geodreieck</span></div>
+  </div>
+</div></header>
+<nav class="nav"><div class="wrap">
+  <a href="#experiencia">Experiência</a><a href="#lei">Lei da reflexão</a><a href="#exercicios">Exercícios</a><a href="#dia-a-dia">Espelhos no dia a dia</a><a href="#ficha-extra">Ficha extra</a>
+</div></nav>
+
+<style>
+main{padding:clamp(16px,3vw,36px) max(4vw,12px) 60px}
+.sheet{max-width:1080px;margin:0 auto 28px;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:clamp(18px,3.4vw,40px);box-shadow:0 1px 0 var(--line)}
+.kick{color:var(--mut);font-size:14px;margin:0 0 4px}
+.task{border-top:1px solid var(--line);margin-top:22px;padding-top:16px}
+.task h3{margin-top:0}
+.two{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.fig{position:relative;width:100%}
+.fig svg{display:block;width:100%;height:auto}
+.btn{min-height:44px;padding:8px 16px;border-radius:8px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;font-size:16px}
+.btn:hover{background:var(--de)}.btn:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--pen);outline-offset:2px}
+.btn.pri{background:var(--ink);color:var(--paper)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.rv .s{opacity:0;transition:opacity .35s}.rv.on .s{opacity:1}
+.rv .sol{display:none}.rv.on .sol{display:block}
+.note{border:1.5px dashed var(--red);border-radius:8px;padding:8px 12px;margin:10px 0}
+.note::before{content:"Correção da tua folha";display:block;font:700 13px var(--sans);color:var(--red)}
+.ok{color:var(--ok);font-weight:700}.bad{color:var(--red);font-weight:700}
+svg text{font-family:var(--sans)}
+.inc{stroke:var(--inc);stroke-width:3;stroke-linecap:round}.incF{fill:var(--inc)}
+.ref{stroke:var(--ref);stroke-width:3;stroke-linecap:round}.refF{fill:var(--ref)}
+.lot{stroke:var(--lot);stroke-width:2;stroke-dasharray:6 5}
+.mir{stroke:var(--mir);stroke-width:4;stroke-linecap:round}.hatch{stroke:var(--mir);stroke-width:1.2}
+.arcA{fill:none;stroke:var(--inc);stroke-width:2}.arcB{fill:none;stroke:var(--ref);stroke-width:2}.arcM{fill:none;stroke:var(--mut);stroke-width:1.6;stroke-dasharray:3 3}.arcT{fill:none;stroke:var(--pen);stroke-width:1.8}
+.lab{fill:var(--ink);font-size:13px;font-weight:700}.lI{fill:var(--inc)}.lR{fill:var(--ref)}.lL{fill:var(--lot)}.lM{fill:var(--mut);font-weight:400}.lP{fill:var(--pen);font-family:var(--hand);font-size:16px}
+.thin{stroke:var(--mut);stroke-width:1.2}
+</style>
+<main>
+
+<!-- ================= EXPERIÊNCIA ================= -->
+<style>
+.opts{display:grid;gap:8px;margin:8px 0}
+.opt{text-align:left;min-height:44px;padding:10px 14px;border:1.5px solid var(--line);border-radius:8px;background:transparent;color:var(--ink);cursor:pointer}
+.opt.good{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,transparent)}.opt.wrong{border-color:var(--red);background:color-mix(in srgb,var(--red) 10%,transparent)}
+.disc{fill:var(--disc);stroke:var(--mut);stroke-width:1.2}.tick{stroke:var(--mut);stroke-width:1}.tl{fill:var(--mut);font-size:11px}
+.lamp{fill:var(--ink)}
+.read{display:flex;gap:18px;flex-wrap:wrap;font-size:20px;font-weight:700;margin:6px 0}
+.read .a{color:var(--inc)}.read .b{color:var(--ref)}
+input[type=range]{width:100%;accent-color:var(--ink);height:32px}
+table{border-collapse:collapse;width:100%;margin:8px 0}
+td,th{border:1px solid var(--line);padding:8px 10px;text-align:center}
+th{text-align:left;font-weight:700;background:var(--de)}
+td.hand{font-family:var(--hand);color:var(--pen);font-size:20px;min-width:52px}
+ol.steps{padding-left:1.3em;margin:6px 0}ol.steps li{margin:3px 0}
+</style>
+<section class="sheet" id="experiencia">
+  <p class="kick">Ótica · 7.º ano · Optik, Klasse 7</p>
+  <h2>Experiência: como é que um espelho reflete a luz?</h2>
+  <p>Nesta experiência descobres sozinho uma regra muito importante da ótica: a <b>lei da reflexão</b>.</p>
+  <div class="de">Wie reflektiert ein Spiegel das Licht? Hier entdeckst du selbst eine wichtige Regel der Optik: das Reflexionsgesetz.</div>
+
+  <div class="task">
+    <h3>Hipótese</h3>
+    <p>Um raio de luz incide obliquamente num espelho. Como é que é refletido? Assinala.</p>
+    <div class="opts" id="hip">
+      <button class="opt" data-ok="0">O raio é sempre refletido na perpendicular (a direito, a 90°).</button>
+      <button class="opt" data-ok="1">O raio é refletido com a mesma inclinação com que chega.</button>
+      <button class="opt" data-ok="0">O raio é refletido numa direção ao acaso.</button>
+    </div>
+    <p id="hipOut" class="pen" aria-live="polite"></p>
+    <div class="de"><b>Vermutung:</b> Ein Lichtstrahl trifft schräg auf einen Spiegel. Wie wird er zurückgeworfen? Kreuze an.<br>
+    ☐ Der Strahl wird immer senkrecht zurückgeworfen. ☒ <b>Der Strahl wird genauso schräg zurückgeworfen, wie er kommt.</b> ☐ Der Strahl wird zufällig in eine Richtung zurückgeworfen.</div>
+  </div>
+
+  <div class="task">
+    <h3>Material e montagem</h3>
+    <p>Conjunto de ótica 1: lâmpada de experiências, diafragma com 1 e 2 fendas, espelho plano/convexo, disco graduado; fonte de alimentação (12 V); 2 cabos.</p>
+    <div class="de"><b>Material:</b> Experimentiersatz Optik 1: Experimentierleuchte, Blende mit 1 und 2 Schlitzen, Plan-/Konvexspiegel, Winkelscheibe; Netzgerät (12 V); 2 Experimentierkabel.</div>
+    <div class="two" style="margin-top:14px">
+      <div>
+        <h3 style="margin-top:0">Procedimento</h3>
+        <ol class="steps">
+          <li>Liga a lâmpada à fonte de alimentação (12 V).</li>
+          <li>Coloca o diafragma de 1 fenda à frente da lâmpada: assim obténs um raio de luz estreito.</li>
+          <li>Põe o disco graduado à frente da lâmpada. Coloca o espelho, com o lado plano, exatamente sobre a cruz no centro do disco. A superfície do espelho fica sobre a linha dos 90°.</li>
+          <li>A linha dos 0° é perpendicular ao espelho: é a <b>normal</b>.</li>
+          <li>Roda o disco até o raio incidir sobre a linha dos 15° e acertar exatamente na cruz.</li>
+          <li>Lê o ângulo de reflexão β do outro lado do disco e escreve-o na tabela.</li>
+          <li>Repete para 30°, 45°, 60° e 75°.</li>
+        </ol>
+        <p><b>Atenção:</b> a lâmpada aquece. Não olhes diretamente para a luz.</p>
+      </div>
+      <div>
+        <p class="kick">Experimenta aqui (vista de cima): move o raio e lê β no disco.</p>
+        <div class="fig"><svg id="sim" viewBox="0 0 640 340" role="img" aria-label="Disco graduado com espelho, normal, raio incidente e raio refletido"></svg></div>
+        <input type="range" id="sa" min="0" max="85" step="1" value="30" aria-label="Ângulo de incidência">
+        <div class="read" aria-live="polite"><span class="a" id="ra">α = 30°</span><span class="b" id="rb">β = 30°</span></div>
+        <div class="row" id="meas">
+          <button class="btn" data-a="15">Medir 15°</button><button class="btn" data-a="30">30°</button><button class="btn" data-a="45">45°</button><button class="btn" data-a="60">60°</button><button class="btn" data-a="75">75°</button>
+        </div>
+      </div>
+    </div>
+    <div class="de"><b>Durchführung:</b> 1. Schließe die Experimentierleuchte an das Netzgerät (12 V) an. 2. Stecke die Blende mit 1 Schlitz vor die Leuchte. So entsteht ein schmaler Lichtstrahl. 3. Lege die Winkelscheibe vor die Leuchte. Stelle den Spiegel mit der ebenen Seite genau auf das Kreuz in der Mitte der Winkelscheibe. Die Spiegelfläche liegt auf der 90°-Linie. 4. Die 0°-Linie steht senkrecht auf dem Spiegel. Sie ist das Lot. 5. Drehe die Winkelscheibe so, dass der Lichtstrahl auf der 15°-Linie genau auf das Kreuz trifft. 6. Lies den Reflexionswinkel β auf der anderen Seite der Winkelscheibe ab und trage ihn in die Tabelle ein. 7. Wiederhole den Versuch für 30°, 45°, 60° und 75°. <b>Achtung:</b> Die Leuchte wird heiß. Schau nicht direkt in die Leuchte.</div>
+  </div>
+
+  <div class="task">
+    <h3>Observação: valores medidos</h3>
+    <div style="overflow-x:auto"><table>
+      <tr><th>Ângulo de incidência α</th><td>15°</td><td>30°</td><td>45°</td><td>60°</td><td>75°</td></tr>
+      <tr><th>Ângulo de reflexão β</th><td class="hand" id="m15"></td><td class="hand" id="m30"></td><td class="hand" id="m45"></td><td class="hand" id="m60"></td><td class="hand" id="m75"></td></tr>
+    </table></div>
+    <div class="row"><button class="btn" id="fillAll">Preencher a tabela toda</button></div>
+    <p><b>O que reparas?</b> Compara α e β.</p>
+    <p class="pen">Vejo que o ângulo de reflexão β é sempre igual ao ângulo de incidência α. Quando o ângulo de incidência aumenta, o ângulo de reflexão aumenta exatamente o mesmo. A minha hipótese estava certa se escolhi a 2.ª opção: o raio é refletido com a mesma inclinação com que chega.</p>
+    <div class="note"><span class="red">Na tua folha, para 75° parece estar escrito 70°. O valor certo é 75°, porque β = α. Na experiência real, diferenças de 1 a 2° são erros de leitura.<br>Na frase em alemão falta a vírgula e o verbo vai para o fim: «Ich sehe<b>,</b> dass der Reflexionswinkel genauso groß <b>ist</b> wie der Einfallswinkel.»</span></div>
+    <div class="de"><b>Beobachtung: Messwerte</b> – Einfallswinkel α: 15°, 30°, 45°, 60°, 75° → Reflexionswinkel β: 15°, 30°, 45°, 60°, 75°.<br><b>Was fällt dir auf?</b> Ich sehe, dass der Reflexionswinkel genauso groß ist wie der Einfallswinkel. Wenn der Einfallswinkel größer wird, dann wird der Reflexionswinkel genauso viel größer. Meine Vermutung war richtig, weil der Strahl genauso schräg zurückgeworfen wird, wie er kommt.</div>
+  </div>
+</section>
+
+<!-- ================= LEI DA REFLEXÃO ================= -->
+<style>
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chip{min-height:44px;padding:8px 12px;border-radius:8px;border:1.5px solid var(--line);background:var(--de);color:var(--ink);cursor:pointer;text-align:left}
+.chip[disabled]{opacity:.3;cursor:default}
+.built{min-height:52px;border:1.5px dashed var(--line);border-radius:8px;padding:10px 12px;font-family:var(--hand);color:var(--pen);font-size:20px}
+.merke{border:2px solid var(--ink);border-radius:10px;padding:14px 18px;margin-top:16px}
+.merke h3{margin:0 0 6px}
+.eq{font-size:30px;font-weight:700;text-align:center;margin:6px 0}
+</style>
+<section class="sheet" id="lei">
+  <p class="kick">Avaliação · Auswertung</p>
+  <h2>A lei da reflexão</h2>
+  <p>Põe as partes da frase pela ordem certa e escreve a lei da reflexão. Clica nas partes, pela ordem.</p>
+  <div class="chips" id="chips"></div>
+  <div class="built" id="built" aria-live="polite"></div>
+  <div class="row"><button class="btn" id="chipReset">Recomeçar</button><button class="btn" id="chipShow">Mostrar a solução</button><span id="chipOut"></span></div>
+  <div class="note"><span class="red">Na folha começaste bem («Bei der Reflexion am ebenen Spiegel sind der Reflexionswinkel und der Einfallswinkel …»), mas faltou terminar com «gleich groß.» e a segunda frase («Außerdem liegen …») ficou incompleta.</span></div>
+  <div class="de"><b>6 Auswertung: Das Reflexionsgesetz.</b> Richtige Reihenfolge: Bei der Reflexion am ebenen Spiegel | sind der Einfallswinkel und der Reflexionswinkel | gleich groß. | Außerdem liegen | der einfallende Lichtstrahl, das Lot und der reflektierte Lichtstrahl | auf einer Ebene.</div>
+
+  <div class="two" style="margin-top:12px">
+    <div class="merke">
+      <h3>Memoriza!</h3>
+      <p>Na reflexão num espelho plano, o <span class="pen">ângulo de reflexão</span> e o <span class="pen">ângulo de incidência</span> são iguais:</p>
+      <p class="eq">α = β</p>
+      <p>O raio incidente, a <span class="pen">normal</span> e o raio refletido estão no mesmo <span class="pen">plano</span>.</p>
+      <p><b>Importante:</b> medimos os ângulos sempre em relação à <b>normal</b>, nunca em relação ao espelho!</p>
+      <p class="ok">Os espaços que preencheste no «Merke!» estão todos certos ✓</p>
+    </div>
+    <div class="fig"><svg id="law" viewBox="0 0 420 300" role="img" aria-label="Esquema da reflexão com raio incidente, normal, raio refletido, ângulos alfa e beta e espelho plano"></svg></div>
+  </div>
+  <div class="de"><b>Merke!</b> Bei der Reflexion am ebenen Spiegel sind der <b>Reflexionswinkel</b> und der <b>Einfallswinkel</b> gleich groß: <b>α = β</b>. Der einfallende Lichtstrahl, das <b>Lot</b> und der reflektierte Lichtstrahl liegen in einer <b>Ebene</b>. Wichtig: Wir messen die Winkel immer zum Lot, nicht zum Spiegel!<br>Beschriftung der Zeichnung: der einfallende Lichtstrahl – das Lot – der reflektierte Lichtstrahl – der ebene Spiegel.</div>
+</section>
+
+<!-- ================= EXERCÍCIOS ================= -->
+<style>
+.match{display:grid;gap:8px}
+.match label{display:grid;grid-template-columns:minmax(0,1fr) 84px;gap:10px;align-items:center;border-bottom:1px dotted var(--line);padding:4px 0}
+select{font:inherit;font-size:16px;min-height:44px;border-radius:8px;border:1.5px solid var(--ink);background:var(--paper);color:var(--ink);padding:4px 8px}
+.defs{font-size:15.5px;margin:6px 0 0;padding-left:0;list-style:none}.defs li{margin:2px 0}
+.vf{display:grid;gap:6px}
+.vf .it{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;border-bottom:1px dotted var(--line);padding:6px 0}
+.vf .it .bt{display:flex;gap:6px}.vf .ex{grid-column:1/-1;font-size:15px}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px}
+.card{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.card .tag{font-weight:700}
+.calc label{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0}
+.calc input{width:90px;font:inherit;font-size:18px;min-height:44px;border-radius:8px;border:1.5px solid var(--ink);background:var(--paper);color:var(--ink);padding:4px 8px}
+</style>
+<section class="sheet" id="exercicios">
+  <p class="kick">Exercícios · Übungen</p>
+  <h2>Exercícios sobre a lei da reflexão</h2>
+  <p>As tarefas ficam mais difíceis de cima para baixo.</p>
+  <div class="de">Die Aufgaben werden von oben nach unten schwieriger.</div>
+
+  <div class="task">
+    <p class="kick">Nível I · Reproduzir (AFB I – Wiedergeben)</p>
+    <h3>Tarefa 1 · Associar</h3>
+    <p>Escreve a letra certa em cada quadrado.</p>
+    <div class="two">
+      <div class="match" id="match">
+        <label>a normal<select data-k="B"><option value="">–</option><option>A</option><option>B</option><option>C</option><option>D</option></select></label>
+        <label>o ângulo de incidência α<select data-k="D"><option value="">–</option><option>A</option><option>B</option><option>C</option><option>D</option></select></label>
+        <label>o ângulo de reflexão β<select data-k="A"><option value="">–</option><option>A</option><option>B</option><option>C</option><option>D</option></select></label>
+        <label>o raio refletido<select data-k="C"><option value="">–</option><option>A</option><option>B</option><option>C</option><option>D</option></select></label>
+      </div>
+      <div>
+        <ul class="defs">
+          <li><b>A</b> ângulo entre o raio refletido e a normal</li>
+          <li><b>B</b> linha auxiliar perpendicular ao espelho</li>
+          <li><b>C</b> raio de luz devolvido pelo espelho</li>
+          <li><b>D</b> ângulo entre o raio incidente e a normal</li>
+        </ul>
+        <div class="row"><button class="btn pri" id="matchCheck">Verificar</button><button class="btn" id="matchShow">Solução</button></div>
+        <p id="matchOut" aria-live="polite"></p>
+      </div>
+    </div>
+    <div class="note"><span class="red">Na tua folha, as duas primeiras letras parecem trocadas: a normal (das Lot) é <b>B</b> e o ângulo de incidência é <b>D</b>. As outras duas (A e C) estão certas ✓</span></div>
+    <div class="de"><b>Aufgabe 1 Zuordnen.</b> Lot → <b>B</b> (Hilfslinie, die senkrecht auf dem Spiegel steht) · Einfallswinkel α → <b>D</b> (Winkel zwischen einfallendem Lichtstrahl und Lot) · Reflexionswinkel β → <b>A</b> (Winkel zwischen reflektiertem Lichtstrahl und Lot) · reflektierter Lichtstrahl → <b>C</b> (Lichtstrahl, der vom Spiegel zurückgeworfen wird).</div>
+  </div>
+
+  <div class="task">
+    <h3>Tarefa 2 · Verdadeiro ou falso?</h3>
+    <div class="vf" id="vf"></div>
+    <p class="ok">Na tua folha estão as quatro certas ✓</p>
+    <div class="de"><b>Aufgabe 2 Richtig oder falsch?</b> 1. Der Einfallswinkel ist immer genauso groß wie der Reflexionswinkel. → <b>richtig</b> · 2. Man misst die Winkel zwischen Lichtstrahl und Spiegel. → <b>falsch</b> (man misst zum Lot) · 3. Das Lot steht im rechten Winkel (90°) auf dem Spiegel. → <b>richtig</b> · 4. α = 20°, dann ist β = 70°. → <b>falsch</b> (β = 20°; 70° ist der Winkel zum Spiegel).</div>
+  </div>
+
+  <div class="task">
+    <p class="kick">Nível II · Aplicar (AFB II – Anwenden)</p>
+    <h3>Tarefa 3 · Construir</h3>
+    <p>Em b) e c) desenha primeiro a normal. Depois mede o ângulo de incidência α com o esquadro. Desenha o raio refletido. Escreve α e β.</p>
+    <div class="g3" id="a3"></div>
+    <p><b>Como fazer:</b> 1. No ponto onde o raio toca o espelho, desenha a normal a 90° do espelho. 2. Mede o ângulo entre o raio incidente e a normal: é α. 3. Do outro lado da normal, marca o mesmo ângulo e desenha o raio refletido, com a seta a sair do espelho.</p>
+    <div class="note"><span class="red">Os teus desenhos estão no bom caminho ✓ (normal a vermelho, α e β marcados). Confirma que os números ficam junto dos arcos entre o raio e a <b>normal</b>, não entre o raio e o espelho. Em a), o ângulo entre o raio e o espelho é cerca de 35°, por isso α = 90° − 35° ≈ 55°.</span></div>
+    <div class="de"><b>Aufgabe 3 Konstruieren.</b> Zeichne bei b) und c) zuerst das Lot ein. Miss dann den Einfallswinkel α mit dem Geodreieck. Zeichne den reflektierten Lichtstrahl. Schreibe α und β dazu.<br><b>Lösung:</b> a) α = β ≈ 55° · b) α = β ≈ 30° · c) α = β ≈ 30°.<br>So geht's: 1. Im Auftreffpunkt das Lot senkrecht (90°) zum Spiegel zeichnen. 2. Den Winkel zwischen einfallendem Strahl und Lot messen: das ist α. 3. Auf der anderen Seite des Lots denselben Winkel abtragen und den reflektierten Strahl zeichnen.</div>
+  </div>
+
+  <div class="task">
+    <h3>Tarefa 4 · Calcular</h3>
+    <p>Um raio de luz incide num espelho. Entre o raio de luz e o espelho há um ângulo de <b>25°</b>.</p>
+    <div class="two">
+      <div class="calc">
+        <label>a) Qual é o ângulo de incidência α? (Dica: a normal faz 90° com o espelho.) <input id="c1" inputmode="numeric" aria-label="alfa em graus">°</label>
+        <label>b) Qual é o ângulo de reflexão β? <input id="c2" inputmode="numeric" aria-label="beta em graus">°</label>
+        <label>c) Qual é o ângulo entre o raio incidente e o raio refletido? <input id="c3" inputmode="numeric" aria-label="ângulo entre os raios em graus">°</label>
+        <div class="row"><button class="btn pri" id="calcCheck">Verificar</button><button class="btn" data-rev="a4box">Ver a resolução</button></div>
+        <p id="calcOut" aria-live="polite"></p>
+      </div>
+      <div class="rv" id="a4box">
+        <div class="fig"><svg id="a4fig" viewBox="0 0 400 220" role="img" aria-label="Raio a 25 graus do espelho, normal, alfa e beta de 65 graus e 130 graus entre os raios"></svg></div>
+        <div class="sol pen">a) α = 90° − 25° = 65°<br>b) β = α = 65°<br>c) α + β = 65° + 65° = 130°<br><span style="font-size:16px">(ou: 180° − 25° − 25° = 130°)</span></div>
+      </div>
+    </div>
+    <div class="note"><span class="red">a) Certo ✓ (65°). b) Escreveste 25°: o ângulo de reflexão é igual ao de incidência, por isso β = 65° (25° é o ângulo com o espelho). c) Escreveste 25 + 25 = 50°: tens de somar α + β = 65° + 65° = 130°.</span></div>
+    <div class="de"><b>Aufgabe 4 Rechnen.</b> Ein Lichtstrahl trifft auf einen Spiegel. Zwischen Lichtstrahl und Spiegel ist ein Winkel von 25°.<br>a) Der Einfallswinkel ist α = 90° − 25° = 65°. b) Der Reflexionswinkel ist genauso groß: β = α = 65°. c) Der Winkel zwischen einfallendem und reflektiertem Lichtstrahl ist α + β = 65° + 65° = 130°.</div>
+  </div>
+
+  <div class="task">
+    <p class="kick">Nível III · Justificar e transferir (AFB III – Begründen und Übertragen)</p>
+    <h3>Tarefa 5 · Encontra o erro</h3>
+    <p>O Tom fez a experiência. Estes são os valores que mediu:</p>
+    <div style="overflow-x:auto"><table style="max-width:520px">
+      <tr><th>Ângulo de incidência</th><td>30°</td><td>45°</td><td>60°</td></tr>
+      <tr><th>«Ângulo de reflexão»</th><td>60°</td><td>45°</td><td>30°</td></tr>
+      <tr><th>Valores certos de β</th><td class="hand">30°</td><td class="hand">45°</td><td class="hand">60°</td></tr>
+    </table></div>
+    <p>O Tom diz: «A lei da reflexão não está certa!» Explica que erro o Tom cometeu. Escreve também quais são os valores certos.</p>
+    <div class="two">
+      <div>
+        <p class="pen">O Tom mediu os ângulos entre o raio refletido e o <b>espelho</b>. O certo é medir os ângulos entre o raio e a <b>normal</b>. Por isso, cada valor dele é 90° menos o valor certo: 90° − 60° = 30°, 90° − 45° = 45°, 90° − 30° = 60°. Os valores certos de β são 30°, 45° e 60°, iguais a α, como diz a lei da reflexão.</p>
+        <div class="row"><button class="btn" id="tomWrong">Como o Tom mediu</button><button class="btn" id="tomRight">Como se deve medir</button></div>
+      </div>
+      <div class="fig"><svg id="tom" viewBox="0 0 400 230" role="img" aria-label="Comparação: ângulo medido ao espelho e ângulo medido à normal"></svg></div>
+    </div>
+    <div class="note"><span class="red">Começaste bem («Tom hat die Winkel zwischen …»). Completa: «Tom hat die Winkel zwischen dem Lichtstrahl und dem Spiegel gemessen. Richtig ist, dass man die Winkel zum Lot misst. Deshalb …»</span></div>
+    <div class="de"><b>Aufgabe 5 Fehler finden.</b> Tom hat die Winkel zwischen dem reflektierten Lichtstrahl und dem Spiegel gemessen. Richtig ist, dass man die Winkel zwischen Lichtstrahl und Lot misst. Deshalb muss man seine Werte von 90° abziehen: Die richtigen Reflexionswinkel sind 30°, 45° und 60°, also genauso groß wie die Einfallswinkel.</div>
+  </div>
+
+  <div class="task">
+    <h3>Tarefa 6 · Dois espelhos</h3>
+    <p>Dois espelhos fazem um ângulo reto entre si.</p>
+    <div class="two">
+      <div>
+        <p>a) Desenha o caminho do raio: primeiro no espelho 1, depois no espelho 2. Desenha a normal em cada espelho.</p>
+        <p class="pen">Vê o desenho: move o raio com o cursor.</p>
+        <p>b) Compara o raio no início e no fim. O que reparas?</p>
+        <p class="pen">O raio que sai é paralelo ao raio que entra, mas vai no sentido contrário: volta para o sítio de onde veio (um pouco desviado para o lado). Acontece para qualquer ângulo, porque as duas reflexões juntas viram o raio 180°.</p>
+        <p>c) Os refletores das bicicletas («olhos de gato») funcionam assim. Explica porque é que um condutor recebe de volta a luz dos seus faróis.</p>
+        <p class="pen">Um refletor tem muitos cantinhos de espelho com faces perpendiculares entre si (três faces a 90°, como o canto de um cubo). Cada cantinho devolve a luz paralela à direção de onde ela veio. Por isso, a luz dos faróis volta exatamente para o carro e o condutor vê o refletor a brilhar, mesmo que a luz chegue de lado.</p>
+      </div>
+      <div>
+        <div class="fig"><svg id="two" viewBox="0 0 520 380" role="img" aria-label="Raio refletido por dois espelhos em ângulo reto"></svg></div>
+        <input type="range" id="tw" min="30" max="75" value="50" aria-label="Ângulo de incidência no espelho 1">
+        <p id="twOut" class="pen" aria-live="polite"></p>
+      </div>
+    </div>
+    <div class="de"><b>Aufgabe 6 Zwei Spiegel.</b> a) Siehe Zeichnung: An jedem Spiegel wird das Lot gezeichnet; am Spiegel 1 ist der Einfallswinkel α, am Spiegel 2 ist er 90° − α. b) Der Lichtstrahl am Ende ist parallel zum Lichtstrahl am Anfang, läuft aber in die Gegenrichtung zurück (etwas seitlich versetzt). c) Fahrradreflektoren („Katzenaugen“) bestehen aus vielen kleinen Ecken mit Spiegelflächen, die im rechten Winkel zueinander stehen. Jede Ecke wirft das Licht parallel in die Richtung zurück, aus der es kommt. Deshalb kommt das Licht der Scheinwerfer genau beim Auto an, und der Autofahrer sieht den Reflektor hell leuchten.</div>
+  </div>
+
+  <div class="task">
+    <h3>Desafio · Profi-Aufgabe</h3>
+    <p>Porque é que te consegues ver num espelho, mas não numa folha de papel branca? Dica: pensa em superfícies lisas e rugosas.</p>
+    <div class="two">
+      <p class="pen">O espelho é muito liso: os raios paralelos são todos refletidos da mesma maneira e continuam arrumados (reflexão regular), por isso forma-se uma imagem. O papel é rugoso (ao microscópio é feito de fibras): cada raio bate num pedacinho com outra inclinação e é refletido noutra direção (reflexão difusa). A luz espalha-se para todo o lado: vemos o papel claro, mas não se forma imagem. Em cada pedacinho, a lei da reflexão continua a valer!</p>
+      <div>
+        <div class="fig"><svg id="rough" viewBox="0 0 520 230" role="img" aria-label="Reflexão numa superfície lisa e numa superfície rugosa"></svg></div>
+        <div class="row"><button class="btn" id="rSmooth">Superfície lisa (espelho)</button><button class="btn" id="rRough">Superfície rugosa (papel)</button></div>
+      </div>
+    </div>
+    <div class="de"><b>Profi-Aufgabe.</b> In einem Spiegel kann man sich sehen, weil seine Oberfläche ganz glatt ist. Alle parallelen Lichtstrahlen werden in dieselbe Richtung reflektiert (gerichtete Reflexion), deshalb entsteht ein Spiegelbild. Ein weißes Blatt Papier ist rau. Die Lichtstrahlen werden in viele verschiedene Richtungen zurückgeworfen (Streuung, diffuse Reflexion). Wir sehen das Papier hell, aber kein Bild. Auch an jeder kleinen Stelle des Papiers gilt das Reflexionsgesetz.</div>
+  </div>
+</section>
+
+<!-- ================= ESPELHOS NO DIA A DIA ================= -->
+<style>
+.forms{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin:10px 0}
+.forms .card svg{width:70px;height:70px;display:block;margin:0 auto 4px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.game{display:grid;gap:6px;margin-top:8px}
+.game .it{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;border-bottom:1px dotted var(--line);padding:6px 0}
+.game .it .bt{display:flex;flex-wrap:wrap;gap:6px}
+.game .btn{min-height:40px;padding:6px 10px;font-size:15px}
+.game .ex{grid-column:1/-1;font-size:15px}
+.stack td{text-align:left}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;white-space:normal;font-weight:700;font-family:var(--sans);font-size:13px;color:var(--mut)}.game .it,.vf .it{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sheet" id="dia-a-dia">
+  <p class="kick">Trabalho de investigação para casa · Forscherauftrag für zu Hause</p>
+  <h2>Espelhos no dia a dia</h2>
+  <h3 style="margin-top:.6em">Há diferentes formas de espelhos</h3>
+  <p>Nem todos os espelhos são planos. Distinguem-se três formas:</p>
+  <div class="forms">
+    <div class="card"><svg viewBox="0 0 70 70"><line x1="35" y1="6" x2="35" y2="64" class="mir"/></svg><b>Espelho plano</b><br>A imagem é do mesmo tamanho que o objeto. É trocada da esquerda para a direita.</div>
+    <div class="card"><svg viewBox="0 0 70 70"><path d="M24 6 Q50 35 24 64" fill="none" class="mir"/></svg><b>Espelho côncavo</b> (curvado para dentro, como o interior de uma colher)<br>Ao perto, a imagem é ampliada. Ao longe, a imagem fica de cabeça para baixo.</div>
+    <div class="card"><svg viewBox="0 0 70 70"><path d="M46 6 Q20 35 46 64" fill="none" class="mir"/></svg><b>Espelho convexo</b> (curvado para fora, como as costas de uma colher)<br>A imagem é reduzida. Em compensação, vê-se muito mais do que está à volta.</div>
+  </div>
+  <div class="de"><b>Es gibt verschiedene Spiegelformen.</b> Nicht jeder Spiegel ist flach. <b>Ebener Spiegel:</b> Das Bild ist so groß wie der Gegenstand. Es ist seitenverkehrt. <b>Hohlspiegel</b> (konkav, nach innen gewölbt): Von nahem ist das Bild vergrößert. Von weitem steht es auf dem Kopf. <b>Wölbspiegel</b> (konvex, nach außen gewölbt): Das Bild ist verkleinert. Dafür sieht man viel mehr von der Umgebung.</div>
+
+  <div class="task">
+    <h3>Experimenta: o objeto e a sua imagem</h3>
+    <div class="row seg" id="mType"><button class="btn" data-t="plano" aria-pressed="false">Plano</button><button class="btn" data-t="concavo" aria-pressed="true">Côncavo</button><button class="btn" data-t="convexo" aria-pressed="false">Convexo</button></div>
+    <div class="fig"><svg id="bench" viewBox="0 0 1000 300" role="img" aria-label="Objeto em frente a um espelho e a respetiva imagem"></svg></div>
+    <label class="kick" for="bd">Distância do objeto ao espelho</label>
+    <input type="range" id="bd" min="40" max="470" value="70">
+    <p id="bOut" class="pen" aria-live="polite"></p>
+    <p id="bOutDe" style="font-size:15px;color:var(--mut)"></p>
+    <p><b>Dica:</b> pega numa colher de sopa! Olha para o lado de dentro e depois para o lado de trás. O que é diferente?</p>
+    <p class="pen">Lado de dentro (côncavo): ao longe vês-te de cabeça para baixo e mais pequeno; muito perto, a imagem fica ampliada. Lado de trás (convexo): vês-te direito e mais pequeno, mas vês muito mais da sala à tua volta.</p>
+    <div class="de"><b>Tipp:</b> Nimm einen Esslöffel! Schau in die Innenseite und dann in die Rückseite. Was ist anders? <b>Lösung:</b> Innenseite (Hohlspiegel): Von weitem steht dein Bild auf dem Kopf und ist verkleinert; ganz nah ist es vergrößert. Rückseite (Wölbspiegel): Dein Bild ist aufrecht und verkleinert, dafür siehst du viel mehr von der Umgebung.</div>
+  </div>
+
+  <div class="task">
+    <h3>A tua tarefa</h3>
+    <p>Procura em casa e no caminho para a escola pelo menos 4 espelhos. Pelo menos um deve ser côncavo e pelo menos um convexo. Tira uma fotografia a cada um e traz as fotografias (no tablet). Preenche a tabela.</p>
+    <p><b>Ideias:</b> casa de banho, espelho de maquilhagem, colher, carro (espelho exterior, retrovisor), espelhos em saídas de estrada, espelho no autocarro ou no supermercado, bola de Natal, lanterna ou farol de bicicleta (por dentro), montra, poça de água, tacho de aço inoxidável.</p>
+    <p class="kick">Treina primeiro: que forma tem cada espelho?</p>
+    <div class="game" id="game"></div>
+    <h3>Exemplo de tabela preenchida</h3>
+    <p class="kick">Exemplo: as tuas fotografias e respostas podem ser diferentes.</p>
+    <table class="stack">
+      <thead><tr><th>Onde encontraste o espelho?</th><th>Forma</th><th>Como é a tua imagem?</th><th>Foto n.º</th></tr></thead>
+      <tbody>
+        <tr><td class="hand">Casa de banho</td><td class="hand">plano</td><td class="hand">do mesmo tamanho, trocada esquerda/direita</td><td class="hand">1</td></tr>
+        <tr><td class="hand">Espelho de maquilhagem</td><td class="hand">côncavo</td><td class="hand">ampliada (muito perto)</td><td class="hand">2</td></tr>
+        <tr><td class="hand">Colher, lado de dentro</td><td class="hand">côncavo</td><td class="hand">de longe: de cabeça para baixo</td><td class="hand">3</td></tr>
+        <tr><td class="hand">Bola de Natal</td><td class="hand">convexo</td><td class="hand">direita, mais pequena, vê-se muita coisa à volta</td><td class="hand">4</td></tr>
+        <tr><td class="hand">Saída de uma garagem</td><td class="hand">convexo</td><td class="hand">carros pequenos, mas vê-se a rua toda</td><td class="hand">5</td></tr>
+      </tbody>
+    </table>
+    <div class="de"><b>Dein Auftrag:</b> Suche zu Hause und auf dem Schulweg mindestens 4 Spiegel. Mindestens einer soll ein Hohlspiegel und einer ein Wölbspiegel sein. Mach von jedem ein Foto und bring die Fotos mit (auf dem Tablet). Fülle die Tabelle aus.<br><b>Beispiel:</b> Badezimmer – eben – gleich groß, seitenverkehrt · Schminkspiegel – hohl – vergrößert (ganz nah) · Löffel innen – hohl – von weitem auf dem Kopf · Weihnachtskugel – gewölbt – verkleinert, man sieht viel Umgebung · Garagenausfahrt – gewölbt – Autos klein, aber man sieht die ganze Straße.</div>
+  </div>
+
+  <div class="task">
+    <h3>Desafio · Profi-Frage</h3>
+    <p>Porque é que o espelho numa saída de estrada é convexo e não plano? Justifica.</p>
+    <div class="two">
+      <p class="pen">Um espelho convexo mostra uma zona muito maior (maior campo de visão). Assim, o condutor que sai vê a estrada para os dois lados, ao virar da esquina, num só espelho. Um espelho plano do mesmo tamanho mostraria só uma faixa estreita. A desvantagem: os carros parecem mais pequenos e mais longe do que estão, por isso é preciso cuidado.</p>
+      <div>
+        <div class="fig"><svg id="fov" viewBox="0 0 520 300" role="img" aria-label="Zona vista num espelho plano e num espelho convexo"></svg></div>
+        <div class="row"><button class="btn" id="fPlano">Espelho plano</button><button class="btn" id="fConv">Espelho convexo</button></div>
+      </div>
+    </div>
+    <div class="de"><b>Profi-Frage:</b> Warum ist der Spiegel an einer Straßenausfahrt gewölbt und nicht eben? <b>Lösung:</b> Ein Wölbspiegel zeigt einen viel größeren Bereich (großes Sichtfeld). So kann der Autofahrer an der Ausfahrt die Straße in beide Richtungen sehen. Ein ebener Spiegel gleicher Größe würde nur einen kleinen Teil zeigen. Nachteil: Die Autos sehen kleiner und weiter weg aus, als sie sind.</div>
+  </div>
+</section>
+
+<!-- ================= FICHA EXTRA ================= -->
+<style>
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:6px;margin-top:8px}
+.num{display:flex;gap:10px;align-items:center;min-height:44px;padding:6px 10px;border:1.5px solid var(--line);border-radius:8px;background:transparent;color:var(--ink);cursor:pointer;text-align:left}
+.num b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--paper);flex:none}
+.num .w{font-family:var(--hand);color:var(--pen);font-size:18px}
+.beam{stroke:var(--beam);stroke-width:13;opacity:.75}
+.beamH{fill:var(--ink)}
+.box{fill:none;stroke:var(--ink);stroke-width:2}
+</style>
+<section class="sheet" id="ficha-extra">
+  <p class="kick">Ficha extra · Übung</p>
+  <h2>Exercício: reflexão da luz</h2>
+  <div class="de">Übung: Reflexion von Licht</div>
+
+  <div class="task">
+    <h3>Tarefa 1 · Os nomes certos</h3>
+    <p>Escreve os termos certos para os números da figura. Clica em cada número.</p>
+    <div class="two">
+      <div class="fig"><svg id="u1" viewBox="0 0 400 260" role="img" aria-label="Figura numerada da reflexão"></svg></div>
+      <div>
+        <div class="nums" id="nums"></div>
+        <p class="kick" style="margin-top:8px">Na fotografia, a figura da folha está cortada. Esta figura tem os mesmos seis elementos: confere a ordem dos números na tua folha.</p>
+      </div>
+    </div>
+    <div class="de"><b>Aufgabe 1:</b> Trage für die Zahlen in der Abbildung die passenden Begriffe ein. 1 einfallender Lichtstrahl · 2 Spiegel · 3 Lot · 4 Einfallswinkel α · 5 Reflexionswinkel β · 6 reflektierter Lichtstrahl.</div>
+  </div>
+
+  <div class="task">
+    <h3>Tarefa 2 · Medir os ângulos</h3>
+    <p>Determina o ângulo de incidência e o ângulo de reflexão.</p>
+    <div class="g3" id="u2"></div>
+    <div class="de"><b>Aufgabe 2:</b> Bestimme die Einfalls- und Reflexionswinkel. a) α = β ≈ 35° · b) α = β ≈ 22° · c) α = β ≈ 25°. (Miss auf deinem Blatt mit dem Geodreieck nach; 1–2° Unterschied sind normal.)</div>
+  </div>
+
+  <div class="task">
+    <h3>Tarefa 3 · Desenhar com 60°</h3>
+    <p>Um raio de luz incide num espelho com um ângulo de incidência de 60°. Desenha o raio incidente e o raio refletido. Escreve os ângulos.</p>
+    <div class="two">
+      <div class="fig"><svg id="u3" viewBox="0 0 420 240" role="img" aria-label="Construção passo a passo com ângulo de incidência de 60 graus"></svg></div>
+      <div>
+        <div class="row"><button class="btn pri" id="u3next">Próximo passo</button><button class="btn" id="u3reset">Recomeçar</button></div>
+        <p id="u3txt" class="pen" aria-live="polite"></p>
+      </div>
+    </div>
+    <div class="de"><b>Aufgabe 3:</b> Ein Lichtstrahl trifft mit einem Einfallswinkel von 60° auf einen Spiegel. Zeichne den einfallenden und den reflektierten Lichtstrahl ein. Notiere die Winkel. <b>Lösung:</b> Mit dem Geodreieck 60° vom Lot abtragen und den einfallenden Strahl zeichnen; auf der anderen Seite des Lots wieder 60° abtragen und den reflektierten Strahl zeichnen. α = β = 60° (der Winkel zum Spiegel ist jeweils 30°).</div>
+  </div>
+
+  <div class="task">
+    <h3>Tarefa 4 · Encontrar o espelho</h3>
+    <p>Determina o ângulo de incidência e o de reflexão. Depois desenha o espelho e a normal.</p>
+    <p><b>Truque:</b> a normal divide ao meio o ângulo entre os dois raios. O espelho é perpendicular à normal, no ponto onde os raios se encontram. Assim, α = β = metade do ângulo entre os raios.</p>
+    <div class="g3" id="u4"></div>
+    <div class="de"><b>Aufgabe 4:</b> Bestimme Einfalls- und Ausfallswinkel. Zeichne dann den Spiegel und das Einfallslot ein. <b>Trick:</b> Das Lot halbiert den Winkel zwischen den beiden Strahlen (Winkelhalbierende). Der Spiegel steht senkrecht zum Lot im Punkt, in dem sich die Strahlen treffen. α = β = halber Winkel zwischen den Strahlen: a) ≈ 30° · b) ≈ 45° · c) ≈ 20° · d) ≈ 60°.</div>
+  </div>
+
+  <div class="task">
+    <h3>Tarefa 5 · Caixas com espelhos</h3>
+    <p>Nas caixas há espelhos. Completa o percurso dos raios e desenha a posição dos espelhos.</p>
+    <div class="g3" id="u5"></div>
+    <div class="de"><b>Aufgabe 5:</b> In den Kästen befinden sich Spiegel. Ergänze die Strahlenverläufe und zeichne die Lage der Spiegel ein.<br>a) Ein waagerechter Spiegel: Der Strahl kommt schräg nach unten und geht mit demselben Winkel schräg nach oben. b) Ein Spiegel unter 45°: Der Strahl wird um 90° nach oben umgelenkt. c) Zwei Spiegel unter 45°: Der Strahl geht nach oben und dann nach links zurück, parallel zum einfallenden Strahl. d) Der linke Strahl trifft auf einen Spiegel unter 45° und geht nach rechts hinaus. Der rechte Strahl hat Pfeile in beide Richtungen: Er trifft senkrecht auf einen waagerechten Spiegel (α = 0°) und läuft auf demselben Weg zurück.</div>
+  </div>
+  <p class="kick" style="margin-top:22px">Os ângulos das figuras foram medidos nas fotografias da tua folha (±2°). Na folha, mede sempre com o esquadro. Die Winkel wurden auf den Fotos gemessen (±2°); miss auf dem Blatt immer mit dem Geodreieck nach.</p>
+</section>
+</main>
+
+<script>
+{
+const R = Math.PI / 180, q = s => document.querySelector(s), qa = s => [...document.querySelectorAll(s)];
+const r1 = v => Math.round(v * 10) / 10;
+const P = (c, a, r) => [c[0] + r * Math.cos(a * R), c[1] - r * Math.sin(a * R)];
+const ln = (a, b, cls) => `<line x1="${r1(a[0])}" y1="${r1(a[1])}" x2="${r1(b[0])}" y2="${r1(b[1])}" class="${cls}"/>`;
+const tx = (p, t, cls = 'lab', anc = 'middle') => `<text x="${r1(p[0])}" y="${r1(p[1])}" class="${cls}" text-anchor="${anc}" dominant-baseline="middle">${t}</text>`;
+function head(a, b, cls, pos = .55) {
+  const dx = b[0] - a[0], dy = b[1] - a[1], l = Math.hypot(dx, dy) || 1, ux = dx / l, uy = dy / l, mx = a[0] + dx * pos, my = a[1] + dy * pos;
+  return `<polygon class="${cls}" points="${r1(mx + ux * 7)},${r1(my + uy * 7)} ${r1(mx - ux * 5 - uy * 5)},${r1(my - uy * 5 + ux * 5)} ${r1(mx - ux * 5 + uy * 5)},${r1(my - uy * 5 - ux * 5)}"/>`;
+}
+const ray = (a, b, k, pos) => ln(a, b, k) + head(a, b, k + 'F', pos);
+function arc(c, r, a1, a2, cls) {
+  if (a2 < a1) [a1, a2] = [a2, a1];
+  const p = P(c, a1, r), e = P(c, a2, r);
+  return `<path d="M${r1(p[0])} ${r1(p[1])}A${r} ${r} 0 ${a2 - a1 > 180 ? 1 : 0} 0 ${r1(e[0])} ${r1(e[1])}" class="${cls}"/>`;
+}
+function mirror(a, b, back) {
+  let s = ln(a, b, 'mir');
+  const dx = b[0] - a[0], dy = b[1] - a[1], l = Math.hypot(dx, dy), ux = dx / l, uy = dy / l, bx = Math.cos(back * R), by = -Math.sin(back * R);
+  for (let t = 5; t < l - 3; t += 8) { const p = [a[0] + ux * t, a[1] + uy * t]; s += ln(p, [p[0] + bx * 7 - ux * 4, p[1] + by * 7 - uy * 4], 'hatch'); }
+  return s;
+}
+// one reflection: mirror through c with direction m (degrees), angle of incidence a; parts split into printed and solution
+function refl(o) {
+  const c = o.c, n = o.m + 90, ar = o.ar || 34;
+  const parts = {
+    mir: mirror(P(c, o.m, o.mir || 110), P(c, o.m + 180, o.mir || 110), n + 180),
+    lot: ln(c, P(c, n, o.lot || 120), 'lot'),
+    inc: ray(P(c, n + o.a, o.len || 130), c, 'inc'),
+    ref: ray(c, P(c, n - o.a, o.len || 130), 'ref'),
+    arcs: o.a > .5 ? arc(c, ar, n, n + o.a, 'arcA') + arc(c, ar + 6, n - o.a, n, 'arcB') + tx(P(c, n + o.a / 2, ar + 13), 'α', 'lab lI') + tx(P(c, n - o.a / 2, ar + 19), 'β', 'lab lR') : ''
+  };
+  const pr = (o.pr || []).map(k => parts[k]).join(''), so = (o.so || []).map(k => parts[k]).join('');
+  return pr + `<g class="s">${so}${o.extra || ''}</g>`;
+}
+
+/* ---------- hipótese ---------- */
+qa('#hip .opt').forEach(b => b.addEventListener('click', () => {
+  qa('#hip .opt').forEach(x => x.classList.remove('good', 'wrong'));
+  const ok = b.dataset.ok === '1';
+  b.classList.add(ok ? 'good' : 'wrong');
+  q('#hipOut').textContent = ok ? 'Certo! É isto que a experiência mostra.' : 'Ainda não. Faz a experiência abaixo e vê o que acontece ao raio.';
+}));
+
+/* ---------- simulador: disco graduado ---------- */
+const sim = q('#sim'), sa = q('#sa');
+function drawSim(a) {
+  const C = [320, 318], Rd = 232;
+  let s = `<path d="M${C[0] - Rd} ${C[1]} A${Rd} ${Rd} 0 0 1 ${C[0] + Rd} ${C[1]} Z" class="disc"/>`;
+  for (let d = -90; d <= 90; d += 5) {
+    const g = 90 - d, big = d % 15 === 0;
+    s += ln(P(C, g, Rd), P(C, g, Rd - (big ? 16 : 8)), 'tick');
+    if (big && Math.abs(d) < 90) s += tx(P(C, g, Rd - 30), Math.abs(d) + '°', 'tl');
+  }
+  s += ln([C[0] - Rd, C[1]], [C[0] + Rd, C[1]], 'thin');
+  s += tx([C[0] - Rd + 26, C[1] - 12], '90°', 'tl') + tx([C[0] + Rd - 26, C[1] - 12], '90°', 'tl');
+  s += ln(C, P(C, 90, Rd - 2), 'lot') + tx(P(C, 90, Rd + 12), 'normal (0°)', 'lab lL');
+  s += `<rect x="${C[0] - 110}" y="${C[1]}" width="220" height="14" rx="2" fill="var(--mir)" opacity=".35"/>` + mirror([C[0] - 110, C[1]], [C[0] + 110, C[1]], 270);
+  const S = P(C, 90 + a, Rd - 6), E = P(C, 90 - a, Rd - 6), Lp = P(C, 90 + a, Rd + 14);
+  s += `<g transform="translate(${r1(Lp[0])} ${r1(Lp[1])}) rotate(${r1(-(90 + a))})"><rect x="-6" y="-11" width="30" height="22" rx="4" class="lamp"/><rect x="-9" y="-3" width="4" height="6" fill="var(--beam)"/></g>`;
+  s += ray(S, C, 'inc') + ray(C, E, 'ref');
+  if (a > 0) s += arc(C, 60, 90, 90 + a, 'arcA') + arc(C, 66, 90 - a, 90, 'arcB') + tx(P(C, 90 + a / 2, 80), 'α', 'lab lI') + tx(P(C, 90 - a / 2, 86), 'β', 'lab lR');
+  s += tx([C[0], C[1] + 26], 'espelho', 'lab lM');
+  sim.innerHTML = s;
+  q('#ra').textContent = `α = ${a}°`; q('#rb').textContent = `β = ${a}°`;
+}
+sa.addEventListener('input', () => drawSim(+sa.value));
+drawSim(30);
+qa('#meas .btn').forEach(b => b.addEventListener('click', () => { const a = +b.dataset.a; sa.value = a; drawSim(a); q('#m' + a).textContent = a + '°'; }));
+q('#fillAll').addEventListener('click', () => [15, 30, 45, 60, 75].forEach(a => q('#m' + a).textContent = a + '°'));
+
+/* ---------- lei: ordenar a frase ---------- */
+const parts = ['Na reflexão num espelho plano,', 'o ângulo de incidência e o ângulo de reflexão', 'são iguais.', 'Além disso,', 'o raio incidente, a normal e o raio refletido', 'estão no mesmo plano.'];
+const shown = [3, 0, 5, 1, 4, 2]; let picked = [];
+const chips = q('#chips'), built = q('#built');
+function drawChips() {
+  chips.innerHTML = shown.map(i => `<button class="chip" data-i="${i}" ${picked.includes(i) ? 'disabled' : ''}>${parts[i]}</button>`).join('');
+  built.textContent = picked.map(i => parts[i]).join(' ');
+  const out = q('#chipOut');
+  if (picked.length === parts.length) {
+    const ok = picked.every((v, k) => v === k);
+    out.innerHTML = ok ? '<span class="ok">Certo! Esta é a lei da reflexão.</span>' : '<span class="bad">Ainda não está certo: recomeça.</span>';
+  } else out.textContent = '';
+}
+chips.addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b || b.disabled) return; picked.push(+b.dataset.i); drawChips(); });
+q('#chipReset').addEventListener('click', () => { picked = []; drawChips(); });
+q('#chipShow').addEventListener('click', () => { picked = [0, 1, 2, 3, 4, 5]; drawChips(); });
+drawChips();
+
+/* ---------- lei: esquema legendado ---------- */
+{
+  const c = [210, 240], a = 40, n = 90;
+  let s = mirror([60, 240], [360, 240], 270) + ln(c, [210, 70], 'lot');
+  s += ray(P(c, n + a, 190), c, 'inc') + ray(c, P(c, n - a, 190), 'ref');
+  s += arc(c, 50, 90, 130, 'arcA') + arc(c, 56, 50, 90, 'arcB') + tx(P(c, 110, 66), 'α', 'lab lI') + tx(P(c, 70, 72), 'β', 'lab lR');
+  s += tx([96, 84], 'raio incidente', 'lab lI') + tx([96, 100], 'einfallender Lichtstrahl', 'lab lM');
+  s += tx([326, 84], 'raio refletido', 'lab lR') + tx([326, 100], 'reflektierter Lichtstrahl', 'lab lM');
+  s += tx([210, 48], 'normal', 'lab lL') + tx([210, 62], 'das Lot', 'lab lM');
+  s += tx([210, 266], 'espelho plano', 'lab') + tx([210, 282], 'der ebene Spiegel', 'lab lM');
+  q('#law').innerHTML = s;
+}
+
+/* ---------- tarefa 1: associar ---------- */
+q('#matchCheck').addEventListener('click', () => {
+  let n = 0; qa('#match select').forEach(s => { const ok = s.value === s.dataset.k; n += ok; s.style.borderColor = ok ? 'var(--ok)' : 'var(--red)'; });
+  q('#matchOut').innerHTML = n === 4 ? '<span class="ok">Tudo certo! 4/4</span>' : `<span class="bad">${n}/4 certas. Tenta outra vez.</span>`;
+});
+q('#matchShow').addEventListener('click', () => { qa('#match select').forEach(s => { s.value = s.dataset.k; s.style.borderColor = 'var(--ok)'; }); q('#matchOut').innerHTML = '<span class="ok">normal → B · α → D · β → A · raio refletido → C</span>'; });
+
+/* ---------- tarefa 2: verdadeiro ou falso ---------- */
+const vf = [
+  ['O ângulo de incidência é sempre igual ao ângulo de reflexão.', true, 'É a lei da reflexão: α = β.'],
+  ['Mede-se o ângulo entre o raio de luz e o espelho.', false, 'Os ângulos medem-se sempre em relação à normal, não ao espelho.'],
+  ['A normal faz um ângulo reto (90°) com o espelho.', true, 'A normal é perpendicular ao espelho.'],
+  ['Se α = 20°, então β = 70°.', false, 'Se α = 20°, então β = 20°. Os 70° seriam o ângulo entre o raio e o espelho.']
+];
+q('#vf').innerHTML = vf.map((v, i) => `<div class="it" data-i="${i}"><span>${i + 1}. ${v[0]}</span><span class="bt"><button class="btn" data-v="1">Verdadeiro</button><button class="btn" data-v="0">Falso</button></span><span class="ex"></span></div>`).join('');
+q('#vf').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const it = b.closest('.it'), v = vf[+it.dataset.i], ok = (b.dataset.v === '1') === v[1];
+  it.querySelector('.ex').innerHTML = `<span class="${ok ? 'ok' : 'bad'}">${ok ? 'Certo' : 'Errado'}: é ${v[1] ? 'verdadeiro' : 'falso'}.</span> <span class="pen" style="font-size:17px">${v[2]}</span>`;
+});
+
+/* ---------- reveal (Ver solução) ---------- */
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-rev]'); if (!b) return;
+  const t = document.getElementById(b.dataset.rev), on = t.classList.toggle('on');
+  if (b.dataset.lab) b.textContent = on ? 'Esconder' : b.dataset.lab;
+});
+function card(id, tag, svg, vb, sol, label) {
+  return `<div class="card rv" id="${id}"><span class="tag">${tag})</span><div class="fig"><svg viewBox="${vb}" role="img" aria-label="${label}">${svg}</svg></div><div class="row"><button class="btn" data-rev="${id}" data-lab="Ver solução">Ver solução</button></div><div class="sol pen">${sol}</div></div>`;
+}
+
+/* ---------- tarefa 3: construir ---------- */
+q('#a3').innerHTML = [
+  ['a', refl({ c: [150, 170], m: 0, a: 55, mir: 125, len: 125, lot: 120, pr: ['mir', 'inc'], so: ['lot', 'ref', 'arcs'] }), 'α = β ≈ 55°'],
+  ['b', refl({ c: [150, 170], m: 0, a: 30, mir: 125, len: 140, lot: 125, pr: ['mir', 'inc'], so: ['lot', 'ref', 'arcs'] }), 'α = β ≈ 30°'],
+  ['c', refl({ c: [140, 160], m: 27, a: 30, mir: 120, len: 130, lot: 120, pr: ['mir', 'inc'], so: ['lot', 'ref', 'arcs'] }), 'α = β ≈ 30°']
+].map(([t, s, sol]) => card('a3' + t, t, s, '0 0 300 210', sol, 'Construção da tarefa 3' + t)).join('');
+
+/* ---------- tarefa 4: calcular ---------- */
+{
+  const c = [200, 180];
+  let s = mirror([40, 180], [360, 180], 270) + ray(P(c, 155, 165), c, 'inc') + arc(c, 70, 155, 180, 'arcM') + tx(P(c, 167.5, 84), '25°', 'lab lM');
+  s += `<g class="s">${ln(c, P(c, 90, 150), 'lot')}${ray(c, P(c, 25, 165), 'ref')}${arc(c, 44, 90, 155, 'arcA')}${arc(c, 50, 25, 90, 'arcB')}${tx(P(c, 122, 60), 'α = 65°', 'lab lI')}${tx(P(c, 58, 66), 'β = 65°', 'lab lR')}${arc(c, 112, 25, 155, 'arcT')}${tx(P(c, 90, 124), '130°', 'lP')}</g>`;
+  q('#a4fig').innerHTML = s;
+}
+q('#calcCheck').addEventListener('click', () => {
+  const v = ['c1', 'c2', 'c3'].map(i => parseFloat(q('#' + i).value.replace(',', '.'))), want = [65, 65, 130];
+  const fb = ['a) α = 90° − 25° = 65°', 'b) β = α = 65°', 'c) α + β = 130°'];
+  q('#calcOut').innerHTML = v.map((x, i) => x === want[i] ? `<span class="ok">${'abc'[i]}) certo ✓</span>` : `<span class="bad">${'abc'[i]}) ainda não:</span> <span class="pen" style="font-size:17px">${fb[i]}</span>`).join('<br>');
+});
+
+/* ---------- tarefa 5: o erro do Tom ---------- */
+function drawTom(right) {
+  const c = [200, 190], a = 30;
+  let s = mirror([40, 190], [360, 190], 270) + ln(c, [200, 40], 'lot') + ray(P(c, 120, 160), c, 'inc') + ray(c, P(c, 60, 160), 'ref');
+  s += arc(c, 46, 90, 120, 'arcA') + tx(P(c, 105, 60), 'α = 30°', 'lab lI');
+  s += right ? arc(c, 52, 60, 90, 'arcB') + tx(P(c, 75, 68), 'β = 30° ✓', 'lab lR') : arc(c, 76, 0, 60, 'arcM') + tx(P(c, 28, 96), 'Tom: 60° ✗', 'lab lM');
+  s += tx([200, 216], right ? 'medido a partir da normal' : 'medido a partir do espelho', 'lab ' + (right ? 'lR' : 'lM'));
+  q('#tom').innerHTML = s;
+}
+q('#tomWrong').addEventListener('click', () => drawTom(false)); q('#tomRight').addEventListener('click', () => drawTom(true)); drawTom(false);
+
+/* ---------- tarefa 6: dois espelhos ---------- */
+const tw = q('#tw');
+function drawTwo(th) {
+  const O = [80, 330], d1 = 150, P1 = [O[0] + d1, O[1]];
+  const y2 = O[1] - d1 / Math.tan(th * R), P2 = [O[0], y2];
+  const S = [P1[0] + 260 * Math.sin(th * R), P1[1] - 260 * Math.cos(th * R)];
+  const L = Math.min(300, (y2 - 6) / Math.cos(th * R)), E = [P2[0] + L * Math.sin(th * R), P2[1] - L * Math.cos(th * R)];
+  let s = mirror([80, 330], [490, 330], 270) + mirror([80, 330], [80, 24], 180);
+  s += tx([300, 352], 'espelho 1', 'lab lM') + `<text x="58" y="180" class="lab lM" text-anchor="middle" transform="rotate(-90 58 180)">espelho 2</text>`;
+  s += ln(P1, [P1[0], P1[1] - 80], 'lot') + ln(P2, [P2[0] + 80, P2[1]], 'lot');
+  s += ray(S, P1, 'inc') + ray(P1, P2, 'ref') + ray(P2, E, 'ref');
+  s += arc(P1, 34, 90 - th, 90, 'arcA') + arc(P1, 40, 90, 90 + th, 'arcB');
+  s += arc(P2, 34, 0, 90 - th, 'arcA') + arc(P2, 40, th - 90, 0, 'arcB');
+  s += tx(P(P1, 90 - th / 2, 52), th + '°', 'lab lI') + tx(P(P2, (90 - th) / 2, 52), (90 - th) + '°', 'lab lI');
+  q('#two').innerHTML = s;
+  q('#twOut').textContent = `Espelho 1: α = β = ${th}°. Espelho 2: α = β = ${90 - th}°. O raio final é paralelo ao raio inicial e volta para trás.`;
+}
+tw.addEventListener('input', () => drawTwo(+tw.value)); drawTwo(50);
+
+/* ---------- desafio: liso ou rugoso ---------- */
+function drawRough(rough) {
+  const y0 = 170, pts = [];
+  for (let x = 30; x <= 490; x += 23) pts.push([x, rough ? y0 + [0, -11, 7, -6, 12, -9, 4, -13, 9, -4, 11, -8, 6, -12, 8, -5, 10, -10, 5, -7, 9][pts.length % 21] : y0]);
+  let s = `<polyline points="${pts.map(p => p.map(r1).join(',')).join(' ')}" fill="none" class="mir"/>`;
+  const d = [Math.SQRT1_2, Math.SQRT1_2];
+  [140, 200, 260, 320, 380].forEach((hx, k) => {
+    let i = pts.findIndex((p, j) => j < pts.length - 1 && hx >= p[0] && hx <= pts[j + 1][0]);
+    const a = pts[i], b = pts[i + 1], t = (hx - a[0]) / (b[0] - a[0]), H = [hx, a[1] + t * (b[1] - a[1])];
+    let nx = (b[1] - a[1]), ny = -(b[0] - a[0]); const nl = Math.hypot(nx, ny); nx /= nl; ny /= nl; if (ny > 0) { nx = -nx; ny = -ny; }
+    const dot = d[0] * nx + d[1] * ny, rx = d[0] - 2 * dot * nx, ry = d[1] - 2 * dot * ny;
+    const S = [H[0] - 130 * d[0], H[1] - 130 * d[1]];
+    s += ray(S, H, 'inc') + ray(H, [H[0] + 125 * rx, H[1] + 125 * ry], 'ref');
+    if (rough) s += ln(H, [H[0] + nx * 30, H[1] + ny * 30], 'lot');
+  });
+  s += tx([260, 210], rough ? 'superfície rugosa: a luz espalha-se (reflexão difusa)' : 'superfície lisa: os raios continuam paralelos (reflexão regular)', 'lab lM');
+  q('#rough').innerHTML = s;
+}
+q('#rSmooth').addEventListener('click', () => drawRough(false)); q('#rRough').addEventListener('click', () => drawRough(true)); drawRough(false);
+
+/* ---------- espelhos: objeto e imagem ---------- */
+let mType = 'concavo';
+const bd = q('#bd');
+function drawBench() {
+  const d = +bd.value, h = 60, X = 520, Y = 180, f = mType === 'concavo' ? 120 : mType === 'convexo' ? -120 : Infinity;
+  const T = [X - d, Y - h];
+  let s = ln([0, Y], [1000, Y], 'thin');
+  const shape = mType === 'plano' ? `M${X} 70 L${X} 290` : mType === 'concavo' ? `M${X - 14} 70 Q${X + 14} 180 ${X - 14} 290` : `M${X + 14} 70 Q${X - 14} 180 ${X + 14} 290`;
+  s += `<path d="${shape}" fill="none" class="mir"/>`;
+  if (isFinite(f)) s += `<circle cx="${X - f}" cy="${Y}" r="4" fill="var(--mut)"/>` + tx([X - f, Y + 16], 'F', 'lab lM');
+  s += ln([X - d, Y], T, 'mir') + `<polygon points="${X - d},${Y - h - 8} ${X - d - 7},${Y - h + 6} ${X - d + 7},${Y - h + 6}" fill="var(--mir)"/>` + tx([X - d, Y + 18], 'objeto', 'lab lM');
+  let txt = '', de = '';
+  const M1 = [X, Y - h];
+  // ray 1: parallel to the axis
+  s += ray(T, M1, 'inc', .5);
+  let dir1, back1;
+  if (!isFinite(f)) { dir1 = [-1, 0]; back1 = [1, 0]; }
+  else { const F = [X - f, Y]; dir1 = [F[0] - M1[0], F[1] - M1[1]]; if (f < 0) dir1 = [-dir1[0], -dir1[1]]; back1 = [-dir1[0], -dir1[1]]; }
+  const nn = v => { const l = Math.hypot(v[0], v[1]); return [v[0] / l, v[1] / l]; };
+  dir1 = nn(dir1); back1 = nn(back1);
+  s += ray(M1, [M1[0] + dir1[0] * 900, M1[1] + dir1[1] * 900], 'ref', .08);
+  // ray 2: to the vertex
+  s += ray(T, [X, Y], 'inc', .5);
+  const dir2 = nn([-d, h]);
+  s += ray([X, Y], [X + dir2[0] * 900, Y + dir2[1] * 900], 'ref', .08);
+  if (isFinite(f) && Math.abs(d - f) < 5) { txt = 'O objeto está no foco: os raios saem paralelos e não se forma imagem.'; de = 'Der Gegenstand steht im Brennpunkt: Es entsteht kein Bild.'; }
+  else {
+    const i = isFinite(f) ? f * d / (d - f) : -d, m = isFinite(f) ? -i / d : 1, xi = X - i, hi = m * h, virt = i < 0;
+    if (virt) s += `<g opacity=".7" style="stroke-dasharray:5 5">${ln(M1, [M1[0] + back1[0] * 400, M1[1] + back1[1] * 400], 'ref')}${ln([X, Y], [X - dir2[0] * 400, Y - dir2[1] * 400], 'ref')}</g>`;
+    if (xi > -5 && xi < 1005) {
+      s += `<line x1="${r1(xi)}" y1="${Y}" x2="${r1(xi)}" y2="${r1(Y - hi)}" stroke="var(--pen)" stroke-width="4" ${virt ? 'stroke-dasharray="6 4"' : ''}/>`;
+      const tip = Y - hi, dirn = hi > 0 ? -1 : 1;
+      s += `<polygon points="${r1(xi)},${r1(tip + dirn * 8)} ${r1(xi - 7)},${r1(tip - dirn * 6)} ${r1(xi + 7)},${r1(tip - dirn * 6)}" fill="var(--pen)"/>` + tx([xi, hi > 0 ? Y + 18 : Y - 14], 'imagem', 'lab lP');
+    }
+    const size = Math.abs(m) > 1.05 ? 'maior (ampliada)' : Math.abs(m) < .95 ? 'mais pequena (reduzida)' : 'do mesmo tamanho';
+    const sizeDe = Math.abs(m) > 1.05 ? 'vergrößert' : Math.abs(m) < .95 ? 'verkleinert' : 'gleich groß';
+    txt = `Imagem ${m > 0 ? 'direita' : 'de cabeça para baixo'}, ${size}.` + (mType === 'plano' ? ' Fica tão longe atrás do espelho como o objeto está à frente.' : mType === 'convexo' ? ' Num espelho convexo é sempre assim.' : m > 0 ? ' Como num espelho de maquilhagem, muito perto.' : ' Como no interior de uma colher, visto de longe.');
+    de = `Das Bild ist ${m > 0 ? 'aufrecht' : 'steht auf dem Kopf'} und ${sizeDe}.`;
+    if (!(xi > -5 && xi < 1005)) txt += ' (A imagem fica fora do desenho, muito longe.)';
+  }
+  q('#bench').innerHTML = s; q('#bOut').textContent = txt; q('#bOutDe').textContent = de;
+}
+qa('#mType button').forEach(b => b.addEventListener('click', () => { mType = b.dataset.t; qa('#mType button').forEach(x => x.setAttribute('aria-pressed', x === b)); drawBench(); }));
+bd.addEventListener('input', drawBench); drawBench();
+
+/* ---------- jogo: que forma tem? ---------- */
+const items = [
+  ['Espelho da casa de banho', 'plano', 'A imagem é do mesmo tamanho.'],
+  ['Espelho de maquilhagem (lado que aumenta)', 'côncavo', 'Muito perto, aumenta a cara.'],
+  ['Colher, lado de dentro', 'côncavo', 'De longe, vês-te de cabeça para baixo.'],
+  ['Colher, lado de trás', 'convexo', 'Imagem pequena e direita.'],
+  ['Espelho exterior do carro (lado do passageiro)', 'convexo', 'Mostra uma zona grande atrás do carro.'],
+  ['Espelho retrovisor dentro do carro', 'plano', 'Mostra os carros com o tamanho certo.'],
+  ['Espelho numa saída de estrada ou garagem', 'convexo', 'Vê-se a rua para os dois lados.'],
+  ['Espelho no autocarro ou no supermercado', 'convexo', 'Vê-se o corredor todo.'],
+  ['Bola de Natal', 'convexo', 'Curvada para fora em todas as direções.'],
+  ['Lanterna ou farol de bicicleta (por dentro)', 'côncavo', 'Junta a luz da lâmpada num feixe.'],
+  ['Montra de uma loja', 'plano', 'O vidro é plano.'],
+  ['Poça de água', 'plano', 'A água parada é plana.'],
+  ['Tacho de aço inoxidável (por fora)', 'convexo', 'Curvado para fora.']
+];
+q('#game').innerHTML = items.map((v, i) => `<div class="it" data-i="${i}"><span>${v[0]}</span><span class="bt">${['plano', 'côncavo', 'convexo'].map(k => `<button class="btn" data-k="${k}">${k}</button>`).join('')}</span><span class="ex"></span></div>`).join('');
+q('#game').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const it = b.closest('.it'), v = items[+it.dataset.i], ok = b.dataset.k === v[1];
+  it.querySelector('.ex').innerHTML = `<span class="${ok ? 'ok' : 'bad'}">${ok ? 'Certo' : 'Não'}: ${v[1]}.</span> <span class="pen" style="font-size:17px">${v[2]}</span>`;
+});
+
+/* ---------- desafio: campo de visão ---------- */
+function drawFov(convex) {
+  const E = [110, 262], M = [300, 96], D = [1, -.08];
+  const nn = v => { const l = Math.hypot(v[0], v[1]); return [v[0] / l, v[1] / l]; };
+  const toE = nn([E[0] - M[0], E[1] - M[1]]), dd = nn(D), n0 = nn([toE[0] + dd[0], toE[1] + dd[1]]), t = [-n0[1], n0[0]];
+  const k = convex ? (38 * R) / 42 : 0, Rc = convex ? 1 / k : Infinity;
+  const pts = [], rays = [];
+  for (let s = -42; s <= 42; s += 14) {
+    const bulge = convex ? (s * s) / (2 * Rc) : 0;
+    const Q = [M[0] + t[0] * s - n0[0] * bulge, M[1] + t[1] * s - n0[1] * bulge];
+    const ph = k * s, n = [n0[0] * Math.cos(ph) + t[0] * Math.sin(ph), n0[1] * Math.cos(ph) + t[1] * Math.sin(ph)];
+    const d = nn([Q[0] - E[0], Q[1] - E[1]]), dot = d[0] * n[0] + d[1] * n[1], r = [d[0] - 2 * dot * n[0], d[1] - 2 * dot * n[1]];
+    pts.push(Q); rays.push([Q, [Q[0] + r[0] * 420, Q[1] + r[1] * 420]]);
+  }
+  const f0 = rays[0], f1 = rays[rays.length - 1];
+  let s = `<polygon points="${[f0[0], f0[1], f1[1], f1[0]].map(p => p.map(r1).join(',')).join(' ')}" fill="var(--ref)" opacity=".13"/>`;
+  rays.forEach(([Q, Z]) => { s += ln(E, Q, 'thin') + ln(Q, Z, 'ref'); });
+  s += `<polyline points="${pts.map(p => p.map(r1).join(',')).join(' ')}" fill="none" class="mir"/>`;
+  s += `<circle cx="${E[0]}" cy="${E[1]}" r="9" fill="var(--ink)"/>` + tx([E[0], E[1] + 22], 'condutor', 'lab lM');
+  s += tx([300, 46], convex ? 'espelho convexo: vê-se uma zona larga' : 'espelho plano: vê-se só uma faixa estreita', 'lab lR');
+  q('#fov').innerHTML = s;
+}
+q('#fPlano').addEventListener('click', () => drawFov(false)); q('#fConv').addEventListener('click', () => drawFov(true)); drawFov(true);
+
+/* ---------- ficha extra, tarefa 1 ---------- */
+{
+  const c = [200, 215], a = 38;
+  let s = mirror([50, 215], [350, 215], 270) + ln(c, [200, 40], 'lot') + ray(P(c, 90 + a, 175), c, 'inc') + ray(c, P(c, 90 - a, 175), 'ref');
+  s += arc(c, 52, 90, 90 + a, 'arcA') + arc(c, 58, 90 - a, 90, 'arcB');
+  const tag = (p, n) => `<circle cx="${r1(p[0])}" cy="${r1(p[1])}" r="12" fill="var(--ink)"/>` + tx(p, n, 'lab').replace('class="lab"', 'class="lab" style="fill:var(--paper)"');
+  s += tag([112, 96], 1) + tag([330, 222], 2) + tag([216, 52], 3) + tag(P(c, 90 + a / 2, 76), 4) + tag(P(c, 90 - a / 2, 80), 5) + tag([290, 96], 6);
+  q('#u1').innerHTML = s;
+  const terms = [['raio incidente', 'einfallender Lichtstrahl'], ['espelho', 'der Spiegel'], ['normal', 'das Lot'], ['ângulo de incidência α', 'der Einfallswinkel α'], ['ângulo de reflexão β', 'der Reflexionswinkel β'], ['raio refletido', 'reflektierter Lichtstrahl']];
+  q('#nums').innerHTML = terms.map((t, i) => `<button class="num" data-i="${i}"><b>${i + 1}</b><span class="w" hidden>${t[0]} <span style="font-family:var(--sans);font-size:14px;color:var(--mut)">· ${t[1]}</span></span><span class="h">mostrar</span></button>`).join('') + `<button class="num" id="numAll"><b>✓</b><span>mostrar todas</span></button>`;
+  q('#nums').addEventListener('click', e => {
+    const b = e.target.closest('.num'); if (!b) return;
+    const show = x => { const w = x.querySelector('.w'), h = x.querySelector('.h'); if (w) { w.hidden = false; h.hidden = true; } };
+    if (b.id === 'numAll') qa('#nums .num').forEach(show); else show(b);
+  });
+}
+
+/* ---------- ficha extra, tarefa 2 ---------- */
+q('#u2').innerHTML = [['a', 35], ['b', 22], ['c', 25]].map(([t, a]) => card('u2' + t, t, refl({ c: [150, 180], m: 0, a, mir: 120, len: 150, lot: 155, pr: ['mir', 'lot', 'inc', 'ref'], so: ['arcs'], extra: tx([150, 200], `α = β ≈ ${a}°`, 'lP') }), '0 0 300 210', `α ≈ ${a}° e β ≈ ${a}°`, 'Tarefa 2' + t)).join('');
+
+/* ---------- ficha extra, tarefa 3: passo a passo ---------- */
+let step = 0;
+const u3t = ['A normal e o espelho já estão desenhados. Carrega em «Próximo passo».', '1. Com o esquadro, mede 60° a partir da normal e desenha o raio incidente (seta para o espelho).', '2. Do outro lado da normal, mede outra vez 60° e desenha o raio refletido (seta a sair).', '3. Escreve os ângulos: α = 60° e β = 60°. O ângulo entre cada raio e o espelho é 30°.'];
+function drawU3() {
+  const c = [210, 200], a = 60;
+  let s = mirror([30, 200], [390, 200], 270) + ln(c, [210, 30], 'lot') + tx([228, 34], 'normal', 'lab lL') + tx([360, 222], 'espelho', 'lab lM');
+  if (step >= 1) s += ray(P(c, 90 + a, 175), c, 'inc') + arc(c, 46, 90, 150, 'arcA') + tx(P(c, 120, 62), '60°', 'lab lI');
+  if (step >= 2) s += ray(c, P(c, 90 - a, 175), 'ref') + arc(c, 52, 30, 90, 'arcB') + tx(P(c, 60, 68), '60°', 'lab lR');
+  if (step >= 3) s += tx([104, 110], 'α = 60°', 'lP') + tx([316, 110], 'β = 60°', 'lP') + arc(c, 90, 150, 180, 'arcM') + tx(P(c, 165, 104), '30°', 'lab lM') + arc(c, 90, 0, 30, 'arcM') + tx(P(c, 15, 104), '30°', 'lab lM');
+  q('#u3').innerHTML = s; q('#u3txt').textContent = u3t[step];
+}
+q('#u3next').addEventListener('click', () => { step = Math.min(3, step + 1); drawU3(); });
+q('#u3reset').addEventListener('click', () => { step = 0; drawU3(); });
+drawU3();
+
+/* ---------- ficha extra, tarefa 4: encontrar o espelho ---------- */
+q('#u4').innerHTML = [
+  ['a', [210, 70], 180, 240, 140, 140],
+  ['b', [140, 190], 155, 65, 140, 140],
+  ['c', [190, 192], 97, 137, 145, 145],
+  ['d', [200, 110], 131, 251, 120, 104]
+].map(([t, c, src, out, l1, l2]) => {
+  const nb = (src + out) / 2, a = Math.abs(src - out) / 2, m = nb - 90;
+  let s = ray(P(c, src, l1), c, 'inc') + ray(c, P(c, out, l2), 'ref');
+  let so = ln(c, P(c, nb, 95), 'lot') + mirror(P(c, m, 48), P(c, m + 180, 48), nb + 180) + arc(c, 30, nb, src, 'arcA') + arc(c, 36, out, nb, 'arcB');
+  so += tx(P(c, (nb + src) / 2, 44), 'α', 'lab lI') + tx(P(c, (nb + out) / 2, 50), 'β', 'lab lR');
+  return card('u4' + t, t, s + `<g class="s">${so}</g>`, '0 0 260 225', `Ângulo entre os raios ≈ ${2 * a}°, por isso α = β ≈ ${a}°.`, 'Tarefa 4' + t);
+}).join('');
+
+/* ---------- ficha extra, tarefa 5: caixas ---------- */
+function beam(a, b, cls = 'beam') { return ln(a, b, cls); }
+function bHead(p, ang) { const t = P(p, ang, 7), l = P(p, ang + 140, 7), r = P(p, ang - 140, 7); return `<polygon points="${t.map(r1)} ${l.map(r1)} ${r.map(r1)}" class="beamH"/>`; }
+const boxes = [
+  ['a', `<rect x="40" y="70" width="170" height="150" class="box"/>` + beam([48, 22], [70, 70]) + bHead([59, 46], -65) + beam([180, 70], [202, 22]) + bHead([191, 46], 65),
+    beam([70, 70], [125, 188]) + beam([125, 188], [180, 70]) + bHead([97, 129], -65) + bHead([152, 129], 65) + mirror([95, 188], [155, 188], 270),
+    'Um espelho horizontal, no fundo: o raio desce e sobe com o mesmo ângulo.'],
+  ['b', `<rect x="70" y="70" width="160" height="150" class="box"/>` + beam([20, 170], [70, 170]) + bHead([45, 170], 0) + beam([150, 70], [150, 18]) + bHead([150, 44], 90),
+    beam([70, 170], [150, 170]) + beam([150, 170], [150, 70]) + bHead([110, 170], 0) + bHead([150, 120], 90) + mirror([128, 192], [172, 148], 315),
+    'Um espelho inclinado a 45° («/»): o raio é desviado 90° para cima.'],
+  ['c', `<rect x="70" y="40" width="160" height="170" class="box"/>` + beam([20, 160], [70, 160]) + bHead([45, 160], 0) + beam([70, 90], [20, 90]) + bHead([45, 90], 180),
+    beam([70, 160], [180, 160]) + beam([180, 160], [180, 90]) + beam([180, 90], [70, 90]) + bHead([125, 160], 0) + bHead([180, 125], 90) + bHead([125, 90], 180) + mirror([158, 182], [202, 138], 315) + mirror([158, 68], [202, 112], 45),
+    'Dois espelhos a 45°: o raio sobe e volta para a esquerda, paralelo ao raio que entrou.'],
+  ['d', `<rect x="40" y="70" width="170" height="160" class="box"/>` + beam([85, 18], [85, 70]) + bHead([85, 44], -90) + beam([150, 18], [150, 70]) + bHead([150, 34], -90) + bHead([150, 54], 90) + beam([210, 180], [255, 180]) + bHead([232, 180], 0),
+    beam([85, 70], [85, 180]) + beam([85, 180], [210, 180]) + bHead([85, 125], -90) + bHead([150, 180], 0) + mirror([63, 158], [107, 202], 45) + beam([150, 70], [150, 125]) + bHead([150, 92], -90) + bHead([150, 108], 90) + mirror([128, 125], [172, 125], 270),
+    'Raio da esquerda: um espelho a 45° («\\») manda-o para a saída da direita. Raio da direita (setas nos dois sentidos): bate perpendicularmente num espelho horizontal (α = 0°) e volta pelo mesmo caminho.']
+];
+q('#u5').innerHTML = boxes.map(([t, pr, so, sol]) => card('u5' + t, t, pr + `<g class="s">${so}</g>`, '0 0 270 240', sol, 'Tarefa 5' + t)).join('');
+}
+</script>
+</body>
+</html>
